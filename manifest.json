@@ -1,0 +1,3019 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "tag": "bundle-v1.0.0",
+  "buildTime": "2026-12-29T08:55:17.618Z",
+  "shellVersion": "1.0.0",
+  "minShellVersion": "1.0.0",
+  "changelog": "",
+  "releaseUrl": "https://github.com/Yu-Nuo/yuejisha-dist/releases/latest",
+  "totalSize": 53954179,
+  "fileCount": 601,
+  "files": [
+    {
+      "path": "assets/audio/bgm/music_default.mp3",
+      "sha256": "5fcefad6d89c2471c2aae05735c7d0cf6faeba015c2679bc6060afb85f8fef9d",
+      "size": 3543457
+    },
+    {
+      "path": "assets/audio/bgm/music_shezhan.mp3",
+      "sha256": "3c3f3a9c8b7a200a88c15e1b82782cc3966c074dcbec31d3e805a27370324db4",
+      "size": 1908329
+    },
+    {
+      "path": "assets/audio/card/female/bagua.mp3",
+      "sha256": "02fc83d3a47c8a9740a0b788a0ea3622a57769d31c4856649f27d9d8b15cdecd",
+      "size": 8194
+    },
+    {
+      "path": "assets/audio/card/female/baiyin.mp3",
+      "sha256": "7cc1eed77b413d72e103860b9da3e93ec2dee71635371dae273cb6ed5f0135f0",
+      "size": 8194
+    },
+    {
+      "path": "assets/audio/card/female/bingliang.mp3",
+      "sha256": "4e94413716127b6585a36a16cbf5b991fddaf6d09cd6b35eefcc77924855c155",
+      "size": 5491
+    },
+    {
+      "path": "assets/audio/card/female/binglinchengxiax.mp3",
+      "sha256": "637dc6a2e0a71b159a24357671c6d7e31900431706439770a5037e8bac1a8d44",
+      "size": 17972
+    },
+    {
+      "path": "assets/audio/card/female/caomu.mp3",
+      "sha256": "c2dd92f98757f97105aa3df6ce79fdc8b14554f3890c26a2b2a1595317890237",
+      "size": 6897
+    },
+    {
+      "path": "assets/audio/card/female/chenghuodajie.mp3",
+      "sha256": "f57b640463e2011513ece66fa426862bd782567857cd3d6a51b5c96c0ca3ec15",
+      "size": 6085
+    },
+    {
+      "path": "assets/audio/card/female/chiling.mp3",
+      "sha256": "3ed74c005c8a1ef7f8a4d6b9fc705b6577883d66621bcd6f6c554018303eda0c",
+      "size": 5207
+    },
+    {
+      "path": "assets/audio/card/female/chitu.mp3",
+      "sha256": "2e24eaf7c3b50231e16e49250e33e496f736d101f9ccb5e7ac3691fbc9336610",
+      "size": 5895
+    },
+    {
+      "path": "assets/audio/card/female/chuqibuyi.mp3",
+      "sha256": "02d92f755116bde3908cb4d83ab78135c7f546c77261b8d7a1f17da0c28b2d37",
+      "size": 15874
+    },
+    {
+      "path": "assets/audio/card/female/cixiong.mp3",
+      "sha256": "d079d86704b6cb8d38ad55fbb96d5bff34582e23db2b93a0eb2318c4ba1dc4b8",
+      "size": 13000
+    },
+    {
+      "path": "assets/audio/card/female/dawan.mp3",
+      "sha256": "85df046706dfc819a26f0017da988610749bc9954295894b55af97226ac826bf",
+      "size": 38553
+    },
+    {
+      "path": "assets/audio/card/female/diaohulishan.mp3",
+      "sha256": "402cdfd942d0663b01725fcb131d989c75b624f772427ac82e24df3cbfc4d01a",
+      "size": 5337
+    },
+    {
+      "path": "assets/audio/card/female/dilu.mp3",
+      "sha256": "6f1fde9f7182aacbdb380c85a69b50809d62b8fc1b928af5c6795f1ae0530138",
+      "size": 7358
+    },
+    {
+      "path": "assets/audio/card/female/dongzhuxianji.mp3",
+      "sha256": "0d228cd71fe3ec34966f9b99618b3e980bced9c6fb476e388de6e095420b57e3",
+      "size": 17964
+    },
+    {
+      "path": "assets/audio/card/female/dz_mantianguohai.mp3",
+      "sha256": "a7004efff7c9810713d3c29c37c32ae95a77a7365f89c45e1a8f4f7bba1d5eb1",
+      "size": 49205
+    },
+    {
+      "path": "assets/audio/card/female/fangtian.mp3",
+      "sha256": "51764e99ce3adf04b1c8489e1e309b0628c540c75771de96b0f9baf6518a5942",
+      "size": 10910
+    },
+    {
+      "path": "assets/audio/card/female/fudichouxin.mp3",
+      "sha256": "28d12a314b948fcc4423a54ecce466b9e0823cc226582cc58d9dcada8efe60ac",
+      "size": 13319
+    },
+    {
+      "path": "assets/audio/card/female/fulei.mp3",
+      "sha256": "e9bad984cb2a77e653cf25a992ceb527a6911ade962265a6b7c498682b9f279c",
+      "size": 4557
+    },
+    {
+      "path": "assets/audio/card/female/guaguliaodu.mp3",
+      "sha256": "bd34daf45146fc7e9d95e3240a36b6e6dc24be8a0b0514189587010689be479b",
+      "size": 5797
+    },
+    {
+      "path": "assets/audio/card/female/guanshi.mp3",
+      "sha256": "ddb58f720e9d71fec3ffda3e96dd3e6dbf9fdc750f5dd11628294e6b008fccb6",
+      "size": 8821
+    },
+    {
+      "path": "assets/audio/card/female/guding.mp3",
+      "sha256": "3801f9abe0d973d7482c93379de9f67c92a1d4584e37bd011a23e2d14516ee54",
+      "size": 7567
+    },
+    {
+      "path": "assets/audio/card/female/guohe.mp3",
+      "sha256": "e1fd57009411c4c375b0784d18343cdd282595e7656b4f6ba725838561336bc4",
+      "size": 5274
+    },
+    {
+      "path": "assets/audio/card/female/gz_guguoanbang.mp3",
+      "sha256": "c09f057f0e86e72cca2c0048f6c81458c3ac5f4a83e1c478c41178ecc571a2b6",
+      "size": 4464
+    },
+    {
+      "path": "assets/audio/card/female/gz_haolingtianxia.mp3",
+      "sha256": "a070e586fddc0fd4677780aadf0dc9b7f6cc0fdca60342e762f47f836e4b573b",
+      "size": 4896
+    },
+    {
+      "path": "assets/audio/card/female/gz_kefuzhongyuan.mp3",
+      "sha256": "ce5611ee882ac09988435b5eb864d15a2b67fa8a9c421315af36fbac0a10724b",
+      "size": 5924
+    },
+    {
+      "path": "assets/audio/card/female/gz_wenheluanwu.mp3",
+      "sha256": "e4c331c58bbda543d270e54f2c67ce439d374eca49dc67cfef197c9422faeece",
+      "size": 5040
+    },
+    {
+      "path": "assets/audio/card/female/hanbing.mp3",
+      "sha256": "02e594665eb4bfbf9fd52fac967fd6a1d2fa68d12bad3bd1a7159c1067ec938d",
+      "size": 7985
+    },
+    {
+      "path": "assets/audio/card/female/hualiu.mp3",
+      "sha256": "6e447e62b85604bf14786678552678da8cf2f063e3ddf57b78f8b64a9817351b",
+      "size": 8194
+    },
+    {
+      "path": "assets/audio/card/female/huogong.mp3",
+      "sha256": "bcce57246734e457dbfeb83d6e237fb1ec0a2911ee2ec20545abfee33d601136",
+      "size": 3607
+    },
+    {
+      "path": "assets/audio/card/female/huoshaolianying.mp3",
+      "sha256": "4cf57472c567bda24c892e2a14dbac84dae9f112929da08ef8291fcc1b47cde6",
+      "size": 7287
+    },
+    {
+      "path": "assets/audio/card/female/jiedao.mp3",
+      "sha256": "5fbc53eab4ea9b9e5767bc02ca54a80e785f26f86bd431ceaf18645f7c9b15a1",
+      "size": 5590
+    },
+    {
+      "path": "assets/audio/card/female/jinchan.mp3",
+      "sha256": "6dae8bb1f6aa5c3b7bb5a611aad09531c96334a4d52c8df6d4ba0330d1e67ea8",
+      "size": 6767
+    },
+    {
+      "path": "assets/audio/card/female/jiu.mp3",
+      "sha256": "e51bf99e4c6a8d5dab5570c29d2581e6fdac5bbe1534c5de425f46c03d14f53d",
+      "size": 2638
+    },
+    {
+      "path": "assets/audio/card/female/jiuwei.mp3",
+      "sha256": "cec1f737a84326d08862d995911393aa4837ace1dd62c08637a0654362d96825",
+      "size": 48613
+    },
+    {
+      "path": "assets/audio/card/female/juedou.mp3",
+      "sha256": "00764c310f554a87f8e7820005b5c6998f662cfe9373ee094ecc0d25fb3e1a27",
+      "size": 3814
+    },
+    {
+      "path": "assets/audio/card/female/jueying.mp3",
+      "sha256": "f846bda932957e6f9893a017dac9eecc59c4a285dc8dd10e277dec08dc4dc8ac",
+      "size": 6940
+    },
+    {
+      "path": "assets/audio/card/female/kaihua.mp3",
+      "sha256": "fa0ce44e8684c9d46848ab8dc31efd1673d92de37a5bec8a276b529a5947a6e6",
+      "size": 6085
+    },
+    {
+      "path": "assets/audio/card/female/kuwu.mp3",
+      "sha256": "afff5a9e40827cfeacf6c33a1096c7966a9baa13e0f2390eb39aab893f567ab9",
+      "size": 31185
+    },
+    {
+      "path": "assets/audio/card/female/lebu.mp3",
+      "sha256": "9252577338130bb30367bb73213987780215218d0f8d7bfdbc67c622af086e4d",
+      "size": 6213
+    },
+    {
+      "path": "assets/audio/card/female/lianjunshengyan.mp3",
+      "sha256": "62e72890d0e5995408526749dca6759243dce2abba8cce99fd72cc6874ed5313",
+      "size": 6767
+    },
+    {
+      "path": "assets/audio/card/female/lulitongxin.mp3",
+      "sha256": "f4396bc1216dfd35c899d5bb781c2aabcfee3f1675ad2a385b09154cba9dd180",
+      "size": 6377
+    },
+    {
+      "path": "assets/audio/card/female/monkey.mp3",
+      "sha256": "c72bea8cf3e567246e8eb41a9ec6fe091b3f185d244ef45c5501140d5bcff0fa",
+      "size": 36719
+    },
+    {
+      "path": "assets/audio/card/female/muniu.mp3",
+      "sha256": "75c48b6d358411fea585cd04d91d64e1ac780dba20aae5867e82823fa87005c0",
+      "size": 10284
+    },
+    {
+      "path": "assets/audio/card/female/nanman.mp3",
+      "sha256": "dc43269b20d10a4770ef7242f4b3189c80471ec610c52fd0233e2bff257944bd",
+      "size": 4859
+    },
+    {
+      "path": "assets/audio/card/female/qijia.mp3",
+      "sha256": "ccd70badde155d529154704b15ed63c66a1e4c304cc188cee648554148c578d7",
+      "size": 7027
+    },
+    {
+      "path": "assets/audio/card/female/qilin.mp3",
+      "sha256": "4a2a0590324095a71ab53533b9ec5ce512e36aaf7313a1f367f38b58005cd086",
+      "size": 8194
+    },
+    {
+      "path": "assets/audio/card/female/qinggang.mp3",
+      "sha256": "31cf29dfa14b6df71f6d91cd4ad40d1be9a679285bbc49ce7207b575172f2ba3",
+      "size": 7567
+    },
+    {
+      "path": "assets/audio/card/female/qinglong.mp3",
+      "sha256": "5ce42c9d477a9b3fd1974dacdcf0c026c982b992380b2aa79023e1235e4a25bd",
+      "size": 11746
+    },
+    {
+      "path": "assets/audio/card/female/qizhengxiangsheng.mp3",
+      "sha256": "49937e03c595d87b0d82bd98031c3b39004a9cdbed55ae3f2cfef501b0b4f5bd",
+      "size": 20866
+    },
+    {
+      "path": "assets/audio/card/female/renwang.mp3",
+      "sha256": "b02f58430e24d0add4cf97edf5af107fa99db9350985edf27d99863d414881f9",
+      "size": 8194
+    },
+    {
+      "path": "assets/audio/card/female/sanjian.mp3",
+      "sha256": "cc77c90f22f41027dbc1ff0a0af9cb806ab13ab51f68d8c430c6ba2e5174dc96",
+      "size": 12582
+    },
+    {
+      "path": "assets/audio/card/female/sha_fire.mp3",
+      "sha256": "2659d4b9df7cc48bd4056d1aaa6c08490e9e0ba1408af9087a4c3b835e5a8a50",
+      "size": 3609
+    },
+    {
+      "path": "assets/audio/card/female/sha_ice.mp3",
+      "sha256": "60549793f359cb1446c723448aa9ff8ff54744c07bad03810be4ad21bdf660f4",
+      "size": 10859
+    },
+    {
+      "path": "assets/audio/card/female/sha_stab.mp3",
+      "sha256": "7bbccf7d4b777126ca559c2a4fc79c9931dc8532d26158d44b3cb34a8cf48a69",
+      "size": 4213
+    },
+    {
+      "path": "assets/audio/card/female/sha_thunder.mp3",
+      "sha256": "88f77bd91b1ea10ee6c6a8bc91f9c3ef08596348dc5250fc136f22db8c216133",
+      "size": 3719
+    },
+    {
+      "path": "assets/audio/card/female/sha.mp3",
+      "sha256": "ad44d3e07b317ad350bb9cd1727610a6bf9a177e840c5b4278d7242ded916b0b",
+      "size": 2972
+    },
+    {
+      "path": "assets/audio/card/female/shan.mp3",
+      "sha256": "14ee446d82f325dc276e0c4d859c5fd111383e299c8fcf37cf711346afe0dba3",
+      "size": 3601
+    },
+    {
+      "path": "assets/audio/card/female/shandian.mp3",
+      "sha256": "186ba05ed384c41b307295c8ef60077d687814bdd672d287b39d546fbb7b3ce0",
+      "size": 4027
+    },
+    {
+      "path": "assets/audio/card/female/shengdong.mp3",
+      "sha256": "30666c52cb031a8a76168f55dee1b43c381751799134fb700762ebd669a64dd2",
+      "size": 7547
+    },
+    {
+      "path": "assets/audio/card/female/shoulijian.mp3",
+      "sha256": "ccb680ab15bc6850c173fa7c0c902e850709939980e494fea3348c38e41c3ec4",
+      "size": 43317
+    },
+    {
+      "path": "assets/audio/card/female/shuiyanqijun.mp3",
+      "sha256": "de0c8f58169a4e3c4a5832d82e91f648b19b1cba772c2f98ecdd161da0fcd9df",
+      "size": 5987
+    },
+    {
+      "path": "assets/audio/card/female/shunshou.mp3",
+      "sha256": "82c32106ab49381ab8ef2b38490604299af8346eeebda370d614b39caaffedc0",
+      "size": 5489
+    },
+    {
+      "path": "assets/audio/card/female/suijiyingbian.mp3",
+      "sha256": "b27dbca6432d4e4c6b3080462c4069b932fbeb9f5c4e5bca9d31eda7533a8775",
+      "size": 18800
+    },
+    {
+      "path": "assets/audio/card/female/taoyuan.mp3",
+      "sha256": "5f77d9af1f101a6a55a7860fd1d7aaf9f1c6b46af197edfd67f5ad03c8f72fc6",
+      "size": 5487
+    },
+    {
+      "path": "assets/audio/card/female/tengjia.mp3",
+      "sha256": "2b5772fbbce322518184308e34fe11be40abc9a23355d84e01fb80ea6f495e31",
+      "size": 7776
+    },
+    {
+      "path": "assets/audio/card/female/tiaojiyanmei.mp3",
+      "sha256": "bb7bfb36a4579382b8da953c9a3aa3cb9992cd8e86c5afb410ae50c7da0a7fc4",
+      "size": 18776
+    },
+    {
+      "path": "assets/audio/card/female/tiesuo.mp3",
+      "sha256": "114f62ef7c757a29f885b273d788c175c48e9a84795b291d7332d72f2f025f90",
+      "size": 6008
+    },
+    {
+      "path": "assets/audio/card/female/toulianghuanzhu.mp3",
+      "sha256": "c3bad3f462c10096f738980be33850ef1b601d37fda350029488e5df90b63e71",
+      "size": 13967
+    },
+    {
+      "path": "assets/audio/card/female/tuixinzhifu.mp3",
+      "sha256": "784feaae41a9728b0cd53f2ac9bd4f36cef025ea9a9241a72b8281ff3e1f524a",
+      "size": 5797
+    },
+    {
+      "path": "assets/audio/card/female/wanjian.mp3",
+      "sha256": "7efe645c4c445fdd3047893274f566a635a0858c42cf5d1d103f5025f3ab18f0",
+      "size": 73653
+    },
+    {
+      "path": "assets/audio/card/female/wugu.mp3",
+      "sha256": "bd27c78f506c3808b4730aad8f9801f73f528a028cc611a6fed2f3c0b9503d0c",
+      "size": 5713
+    },
+    {
+      "path": "assets/audio/card/female/wuliu.mp3",
+      "sha256": "5445966a2e24d0fd283d535fd250effcbfa990df9343ca98176b4253b6c8ea23",
+      "size": 7985
+    },
+    {
+      "path": "assets/audio/card/female/wuxie.mp3",
+      "sha256": "1b8fcd2cc625bf1bbb004aaeb6d6fffe90c618326aabd9a493ccfbafd252db68",
+      "size": 5170
+    },
+    {
+      "path": "assets/audio/card/female/wuzhong.mp3",
+      "sha256": "30b8e77b7e6b8ea7bbfd52688aa209bf44137bc04c6a3acc84f248725c108d83",
+      "size": 4965
+    },
+    {
+      "path": "assets/audio/card/female/xietianzi.mp3",
+      "sha256": "57a47d5cf453e377b0cbf7e67255f601490599d55615b6b3e24bac4b9a645982",
+      "size": 13007
+    },
+    {
+      "path": "assets/audio/card/female/xuelunyang.mp3",
+      "sha256": "cbff3644448f777857dfc61be12625546b7e2a88a81034efd4b4631d0522b3e4",
+      "size": 97923
+    },
+    {
+      "path": "assets/audio/card/female/yiyi.mp3",
+      "sha256": "1a10260313e80f9188dab54b329d82147fd5b34726f58785ebf5f46d9b988bcd",
+      "size": 11148
+    },
+    {
+      "path": "assets/audio/card/female/yuanjiao.mp3",
+      "sha256": "1a37729b4b1a840e950529beff65bd62011048bcb6bb5143c82295d51836c3c0",
+      "size": 5907
+    },
+    {
+      "path": "assets/audio/card/female/zengbin.mp3",
+      "sha256": "b6f911e6a678a998ddf0d52e5f64e4b29d6f531ac4c4e738bcdd9ca98b8d91c2",
+      "size": 7157
+    },
+    {
+      "path": "assets/audio/card/female/zhangba.mp3",
+      "sha256": "cff4661a429dc653f4be44fdc54605d6d408cd1ea4e03734ab3d621aee3531b2",
+      "size": 9448
+    },
+    {
+      "path": "assets/audio/card/female/zhibi.mp3",
+      "sha256": "aab61effc3fe3d5420204dc5a39670eb78637c7731b2139b46f5600d60c29a6a",
+      "size": 7364
+    },
+    {
+      "path": "assets/audio/card/female/zhuahuang.mp3",
+      "sha256": "6b0a4f400ea75dfddbdd157bfc32d48f0ad1fec4494888db5165e1162145cc04",
+      "size": 9866
+    },
+    {
+      "path": "assets/audio/card/female/zhuge.mp3",
+      "sha256": "073e2546f7d79e0498b550289e69ea2c4492905927bbd376ca0f249524ebf429",
+      "size": 9448
+    },
+    {
+      "path": "assets/audio/card/female/zhujinqiyuan.mp3",
+      "sha256": "956e34f49d6df9b49ce19e4c4bc081609d09588485862b1d7f5515216a383d7b",
+      "size": 20054
+    },
+    {
+      "path": "assets/audio/card/female/zhuque.mp3",
+      "sha256": "8ef5d661ae4384694f5338fbad7dcaa58256e1d3abc9c82d27725c614ce7db44",
+      "size": 10075
+    },
+    {
+      "path": "assets/audio/card/female/zixin.mp3",
+      "sha256": "f692d321fab7ea0a747f4793f94e549cdcc1837e3aed1498f5e7c357f44f1a28",
+      "size": 7149
+    },
+    {
+      "path": "assets/audio/card/male/bagua.mp3",
+      "sha256": "5a715c60a783dc87b6f4f12002f2bcf8a1c4b2266c40df16b6bc1c78e84f53aa",
+      "size": 7567
+    },
+    {
+      "path": "assets/audio/card/male/baiyin.mp3",
+      "sha256": "f84bb1a6bbd7ad9e5499a589e9f4a319d986d0425d4aee8be24b5549218adb39",
+      "size": 8821
+    },
+    {
+      "path": "assets/audio/card/male/bingliang.mp3",
+      "sha256": "474e0b2f5903f1ec3deae9a863f8b77aeb26df9e200241f818912175b0ebbc32",
+      "size": 5596
+    },
+    {
+      "path": "assets/audio/card/male/binglinchengxiax.mp3",
+      "sha256": "baaf9561132d6833036dbd109d78098b59ae24c901018377b1b8d0d973129e11",
+      "size": 20866
+    },
+    {
+      "path": "assets/audio/card/male/caomu.mp3",
+      "sha256": "5f4c0d2455a9c20a59d58f0d6ca4e8bb655167aa5690f32be7725ffaea65896f",
+      "size": 7677
+    },
+    {
+      "path": "assets/audio/card/male/chenghuodajie.mp3",
+      "sha256": "57a21887911e94b570eca5e3d4e2a83ad1897253de03d5cd4dd7af71e0803b73",
+      "size": 6085
+    },
+    {
+      "path": "assets/audio/card/male/chiling.mp3",
+      "sha256": "eb8b98cec63a639720ee6f389e6840550f4bf567b473ecd2004f51bc10b131b8",
+      "size": 4947
+    },
+    {
+      "path": "assets/audio/card/male/chitu.mp3",
+      "sha256": "7781e7722db931634ff7bb271c83f515db86954bc48a717072e02798c249a46c",
+      "size": 6104
+    },
+    {
+      "path": "assets/audio/card/male/chuqibuyi.mp3",
+      "sha256": "49b4221e4911bf77079fe85586e0c8dc9a2f469831c25987c71fbcfde8712f14",
+      "size": 18382
+    },
+    {
+      "path": "assets/audio/card/male/cixiong.mp3",
+      "sha256": "15f430f7398449911b91db34ace711d70cb87e223cceb20a9f8fdd193cbd01c5",
+      "size": 12791
+    },
+    {
+      "path": "assets/audio/card/male/dawan.mp3",
+      "sha256": "cd0f88ccdc10269d1e8430e8ea770f58483a1101275997dc9a6e0d55cec13f1b",
+      "size": 36049
+    },
+    {
+      "path": "assets/audio/card/male/diaohulishan.mp3",
+      "sha256": "f635f4793b5b4d2bc66c82ab5c8474919ffbe7c30a8cd7f6235ae7351f214165",
+      "size": 5727
+    },
+    {
+      "path": "assets/audio/card/male/dilu.mp3",
+      "sha256": "f39524735b3d172814d6bef9a4e4e1fafc504a79b00f2aec5d8e397139977b70",
+      "size": 5477
+    },
+    {
+      "path": "assets/audio/card/male/dongzhuxianji.mp3",
+      "sha256": "e8c736365dc66486e22ef1e8afb9dd2d71dbfdebaf99ee90071c3d1f41a7f728",
+      "size": 19636
+    },
+    {
+      "path": "assets/audio/card/male/dz_mantianguohai.mp3",
+      "sha256": "e87063c501cc970c6e86d37e08ab0c9a3e5d17eb060029de438dc8750d6d998c",
+      "size": 51295
+    },
+    {
+      "path": "assets/audio/card/male/fangtian.mp3",
+      "sha256": "1652e6fe0227a7eb55cd6813a29e6ef9edf3e19fac7db8479ec63948a254d176",
+      "size": 12791
+    },
+    {
+      "path": "assets/audio/card/male/fudichouxin.mp3",
+      "sha256": "a84b0bd69ccb37582c565564702b138d90ce44054d56ea49bd28da1b07040058",
+      "size": 14001
+    },
+    {
+      "path": "assets/audio/card/male/fulei.mp3",
+      "sha256": "4cd3ef9e52d8505c4ef0f1177206016f4395b42b5341a9a014003520b8112e0b",
+      "size": 5727
+    },
+    {
+      "path": "assets/audio/card/male/guaguliaodu.mp3",
+      "sha256": "f4c2ee2856a0f7c4d1acd4fc180db28f839ebb71edb8441b9c74bb58315a2ee2",
+      "size": 6085
+    },
+    {
+      "path": "assets/audio/card/male/guanshi.mp3",
+      "sha256": "c59367572cdcff599f72a8bd180baec1aceba75e0653ddf31e2a005d7ecd61fc",
+      "size": 9239
+    },
+    {
+      "path": "assets/audio/card/male/guding.mp3",
+      "sha256": "79c5d3caaba71a0dd63b11c115d6098100182a313fa6951e47d5ebc8be20a8e5",
+      "size": 8403
+    },
+    {
+      "path": "assets/audio/card/male/guohe.mp3",
+      "sha256": "399f43254531858d88ee2c549ec0788c1789791e834a9f039d22d767d9ea028f",
+      "size": 6319
+    },
+    {
+      "path": "assets/audio/card/male/gz_guguoanbang.mp3",
+      "sha256": "c1c60cdf5c1cc270d19a02ca537556f7b622fbbbc15bc3db5483672865821704",
+      "size": 4320
+    },
+    {
+      "path": "assets/audio/card/male/gz_haolingtianxia.mp3",
+      "sha256": "1e5a4999ff107cdf350218ced0f18d000b7133f45415f0660cca923a5bb37099",
+      "size": 4176
+    },
+    {
+      "path": "assets/audio/card/male/gz_kefuzhongyuan.mp3",
+      "sha256": "75e96062c4ba91910bc046c4392fd0fa3a0784fc95da358bea7e05c4f59caae7",
+      "size": 7073
+    },
+    {
+      "path": "assets/audio/card/male/gz_wenheluanwu.mp3",
+      "sha256": "a7c2fc93e7396fe6524be1d13076d21b5973c657b4388ea7441c09ba0f387825",
+      "size": 5184
+    },
+    {
+      "path": "assets/audio/card/male/hanbing.mp3",
+      "sha256": "c0c50e7b3152e16e21cff24d230f06a73e5200ded43d7e27222e41ea7d4595be",
+      "size": 8612
+    },
+    {
+      "path": "assets/audio/card/male/hualiu.mp3",
+      "sha256": "f700a978f28edf975a1e34338167e401c156327b69cfe5cfa2b4f6fc9fa6487b",
+      "size": 6522
+    },
+    {
+      "path": "assets/audio/card/male/huogong.mp3",
+      "sha256": "ae8bfbe22b6934d1bb66d408e3cbc3e12308ca574e0cba604fd4ce4953f648e5",
+      "size": 5487
+    },
+    {
+      "path": "assets/audio/card/male/huoshaolianying.mp3",
+      "sha256": "cfcd357b54893c797402d53a925f1587a649e6ee4c2b7804b79b63700729b55f",
+      "size": 6507
+    },
+    {
+      "path": "assets/audio/card/male/jiedao.mp3",
+      "sha256": "dca64665cd76c8c853c2694412cd0a98411c874c065d73c89d0f5de9637b4e52",
+      "size": 6635
+    },
+    {
+      "path": "assets/audio/card/male/jinchan.mp3",
+      "sha256": "ea410d58ee5bc28071c8610d1c2688ff0c9cedfb5dd884dd62e68bb96217ebc8",
+      "size": 7677
+    },
+    {
+      "path": "assets/audio/card/male/jiu.mp3",
+      "sha256": "0b60dad8a36adab839fd483fb810c8c55f270b68e38db099db37e3e6c9946a2b",
+      "size": 3622
+    },
+    {
+      "path": "assets/audio/card/male/jiuwei.mp3",
+      "sha256": "cec1f737a84326d08862d995911393aa4837ace1dd62c08637a0654362d96825",
+      "size": 48613
+    },
+    {
+      "path": "assets/audio/card/male/juedou.mp3",
+      "sha256": "079662661c9ad20fdca3636e7451fde46d696b522d06ca9b1770d9bbc5c40501",
+      "size": 3187
+    },
+    {
+      "path": "assets/audio/card/male/jueying.mp3",
+      "sha256": "b9f18c73f60f3727376d17fa9a6b6ec04055ed7b92f0748bdb71897384d93430",
+      "size": 7149
+    },
+    {
+      "path": "assets/audio/card/male/kaihua.mp3",
+      "sha256": "4a7e84f0485d7027d0f9ef3b4db0726d5ee45fb5c10cbe15cdf1bd947dcf256f",
+      "size": 6085
+    },
+    {
+      "path": "assets/audio/card/male/kuwu.mp3",
+      "sha256": "afff5a9e40827cfeacf6c33a1096c7966a9baa13e0f2390eb39aab893f567ab9",
+      "size": 31185
+    },
+    {
+      "path": "assets/audio/card/male/lebu.mp3",
+      "sha256": "91f9035c6c4776b1a5d7dbf8c83d2e2b3b2f0994d68d22aafd3373c463071488",
+      "size": 5690
+    },
+    {
+      "path": "assets/audio/card/male/lianjunshengyan.mp3",
+      "sha256": "8a24dbf7c57f034566ce3bde77b32337f2cfd110c0272550ba9c55fde752c5c1",
+      "size": 6117
+    },
+    {
+      "path": "assets/audio/card/male/lulitongxin.mp3",
+      "sha256": "c39d6767218121fed2054630e7859c4e79ff0feffa7b6de3d6136222ce590974",
+      "size": 6117
+    },
+    {
+      "path": "assets/audio/card/male/monkey.mp3",
+      "sha256": "c72bea8cf3e567246e8eb41a9ec6fe091b3f185d244ef45c5501140d5bcff0fa",
+      "size": 36719
+    },
+    {
+      "path": "assets/audio/card/male/muniu.mp3",
+      "sha256": "29263bf90b922515dcb814381bc1fcba48f67431f870b83af99aade63c9b1e73",
+      "size": 9657
+    },
+    {
+      "path": "assets/audio/card/male/nanman.mp3",
+      "sha256": "e2f5a92229eaa91a9f8a0b6a6355001532732e87ebe0a1054dc5c7e3761d0a0a",
+      "size": 5694
+    },
+    {
+      "path": "assets/audio/card/male/qijia.mp3",
+      "sha256": "3da91dda80658124d58b6fa1bfe4ff589f397fb6c9a542812a9a11c4e6e5e91f",
+      "size": 7287
+    },
+    {
+      "path": "assets/audio/card/male/qilin.mp3",
+      "sha256": "d8b36c6f50b4de3367cb91155182a9b372ca126b0fde89e47dbee367b2bf2f80",
+      "size": 7776
+    },
+    {
+      "path": "assets/audio/card/male/qinggang.mp3",
+      "sha256": "842c9fea3795be4832e47bbacbee856853dffcbeb17ad75d7b7b848a45ad95a6",
+      "size": 8194
+    },
+    {
+      "path": "assets/audio/card/male/qinglong.mp3",
+      "sha256": "cdf3257bf3bb7b5d2eeec15000bf04fb9a1ebccaf8f1b1afa29c2abfa19218bb",
+      "size": 11955
+    },
+    {
+      "path": "assets/audio/card/male/qizhengxiangsheng.mp3",
+      "sha256": "2fd61996562869cb08e58d04c83d42498ce389369b7920f3499181465e079f0d",
+      "size": 25045
+    },
+    {
+      "path": "assets/audio/card/male/renwang.mp3",
+      "sha256": "7d856f66426e1255639fff8687091ab1c1847d36f0408543f137ebc958911f93",
+      "size": 9030
+    },
+    {
+      "path": "assets/audio/card/male/sanjian.mp3",
+      "sha256": "ca047a5b965a4686627f95683d78ee2fd500d523c587867893d366935b551c48",
+      "size": 12373
+    },
+    {
+      "path": "assets/audio/card/male/sha_fire.mp3",
+      "sha256": "1dc14eb9d53a3233655f8541a2184f1a31c49b7c844fc0c023325b5a9d6b77fe",
+      "size": 3295
+    },
+    {
+      "path": "assets/audio/card/male/sha_ice.mp3",
+      "sha256": "5b0b5c06e10babbc848d48c4e0b937ee9e5bad2fcfde793de19604e00287f435",
+      "size": 12530
+    },
+    {
+      "path": "assets/audio/card/male/sha_stab.mp3",
+      "sha256": "c5ff126cf0a997e81e5482e9299016632335c8bf302f0b69c05f99cb1ad68b3b",
+      "size": 3925
+    },
+    {
+      "path": "assets/audio/card/male/sha_thunder.mp3",
+      "sha256": "62efe8df0b0d924bc1b0d7d3934b8b41d9cc962ae2ecdefeac0195debfebb5ab",
+      "size": 3824
+    },
+    {
+      "path": "assets/audio/card/male/sha.mp3",
+      "sha256": "ac6babcb2c76a704a0c218116b38801091926898d2bdcbf728709043e980d552",
+      "size": 3494
+    },
+    {
+      "path": "assets/audio/card/male/shan.mp3",
+      "sha256": "e9e3bf25b2135c952955e29fd186245b9001a6fc126349e2762cae702c500821",
+      "size": 3601
+    },
+    {
+      "path": "assets/audio/card/male/shandian.mp3",
+      "sha256": "c5ad0c50d2ca7110501be7243db00ab82f8eb52fd08a5e306fe641fefbd2b7e4",
+      "size": 3922
+    },
+    {
+      "path": "assets/audio/card/male/shengdong.mp3",
+      "sha256": "c2658c8257f8307e246204e9a8c99bdaee252f9bf248851a87047f306e9bc6a9",
+      "size": 7937
+    },
+    {
+      "path": "assets/audio/card/male/shoulijian.mp3",
+      "sha256": "ccb680ab15bc6850c173fa7c0c902e850709939980e494fea3348c38e41c3ec4",
+      "size": 43317
+    },
+    {
+      "path": "assets/audio/card/male/shuiyanqijun.mp3",
+      "sha256": "dea961b05d5011c5d1ebad03c52a5cdf98adf2d7eafd3e513c8a9db5b4f13648",
+      "size": 6117
+    },
+    {
+      "path": "assets/audio/card/male/shunshou.mp3",
+      "sha256": "9c37fc5f677bc6aad14194e49c2e0edce12bf9506212b6e886c4864d17df8e0e",
+      "size": 6430
+    },
+    {
+      "path": "assets/audio/card/male/suijiyingbian.mp3",
+      "sha256": "54a9eaf2c43b3333ddb2bdde6df79df443b28a00a855368c24e7e02687a11399",
+      "size": 21308
+    },
+    {
+      "path": "assets/audio/card/male/taoyuan.mp3",
+      "sha256": "c18cc192169abe4b94a0d8f8500c460ecc67933368beb6ba9bdfdcb2c9b0b1c9",
+      "size": 6323
+    },
+    {
+      "path": "assets/audio/card/male/tengjia.mp3",
+      "sha256": "d704c2f706a8bc604262f544be4af7e314d8ac250cd36b8702cc0980bdb0dbba",
+      "size": 6522
+    },
+    {
+      "path": "assets/audio/card/male/tiaojiyanmei.mp3",
+      "sha256": "96484167641f55cd79551110107035931b8f21b3fb5ef1394ca19b6989a7e118",
+      "size": 19644
+    },
+    {
+      "path": "assets/audio/card/male/tiesuo.mp3",
+      "sha256": "4dee9da05fa3142475cd5978b4cb9f6e98f8d1a06ffc50e72892f1b3206cd690",
+      "size": 6321
+    },
+    {
+      "path": "assets/audio/card/male/toulianghuanzhu.mp3",
+      "sha256": "6d64ee19a0414da524eecf366818a21a36db003d949f53e7231cfc0ac61a5967",
+      "size": 15046
+    },
+    {
+      "path": "assets/audio/card/male/tuixinzhifu.mp3",
+      "sha256": "5cdc0b69484a2e6f3952d73a47d00d7b6569d65a95db43b13a06934bcecb0f27",
+      "size": 6805
+    },
+    {
+      "path": "assets/audio/card/male/wangmeizhike.mp3",
+      "sha256": "eeefca50c59373953cd73985cf064ddc62e4ad875f2fd88e5dbf4864d7ff49df",
+      "size": 10291
+    },
+    {
+      "path": "assets/audio/card/male/wanjian.mp3",
+      "sha256": "b7255f33feb71568003ffdc31ccba78f15270209bfb1052337ef000266a29560",
+      "size": 83043
+    },
+    {
+      "path": "assets/audio/card/male/wugu.mp3",
+      "sha256": "cae64f43e4d5eb02c9306e06e295a6e4bfd3a36c39c9f553f9a1a94c10b5e78f",
+      "size": 6863
+    },
+    {
+      "path": "assets/audio/card/male/wuliu.mp3",
+      "sha256": "159a2e59966ed75b83dfc79b69e40b410af95ed751c4b28b5c0568ecf7b2034a",
+      "size": 7776
+    },
+    {
+      "path": "assets/audio/card/male/wuxie.mp3",
+      "sha256": "54b5ddb024e4d19ee1b320e7f14ac3ba9386e6e974de8f7d50f6311a7464e390",
+      "size": 6528
+    },
+    {
+      "path": "assets/audio/card/male/wuzhong.mp3",
+      "sha256": "ea5da3904e41c1efc7de547707da7ac8917aa64d049fe3ebd1bb437f12498ace",
+      "size": 5592
+    },
+    {
+      "path": "assets/audio/card/male/xietianzi.mp3",
+      "sha256": "3dccc3a125dce8c9a474e3801d9b3185572bfb663d309234037a67fe92bfdb67",
+      "size": 9497
+    },
+    {
+      "path": "assets/audio/card/male/xuelunyang.mp3",
+      "sha256": "cbff3644448f777857dfc61be12625546b7e2a88a81034efd4b4631d0522b3e4",
+      "size": 97923
+    },
+    {
+      "path": "assets/audio/card/male/yiyi.mp3",
+      "sha256": "e2bb8c34e81cb6d955a166d4fab81eefb8d6a93b14f814aaec59f620526bf50a",
+      "size": 5899
+    },
+    {
+      "path": "assets/audio/card/male/yuanjiao.mp3",
+      "sha256": "d988dec088c378ddb82d9b7a1ee3639b41a17805285b6bb26c96d2da9e797a48",
+      "size": 6325
+    },
+    {
+      "path": "assets/audio/card/male/zengbin.mp3",
+      "sha256": "3c34edb386105c17b991ac28a2fa470be3097d9387a09b9bac7b9e511aed6ca1",
+      "size": 7937
+    },
+    {
+      "path": "assets/audio/card/male/zhangba.mp3",
+      "sha256": "4b7fce8abdae777b4e7548a9a20cfe5f899d4c13b8c15acbc9321ef9a5c31c2f",
+      "size": 10701
+    },
+    {
+      "path": "assets/audio/card/male/zhibi.mp3",
+      "sha256": "1eaf5490094aa33568177f027746aa046fbe2e7c3455ebd8a508b3726a72aa7f",
+      "size": 7051
+    },
+    {
+      "path": "assets/audio/card/male/zhuahuang.mp3",
+      "sha256": "cc9d7f500d1d6556a99ea5489391055ab5a48efbba2acccb49d39da97fda1a72",
+      "size": 10075
+    },
+    {
+      "path": "assets/audio/card/male/zhuge.mp3",
+      "sha256": "9e236cf2c9b47072da5b9ddc599618054bf8a031f46f5c45e6159fea78863cd1",
+      "size": 10910
+    },
+    {
+      "path": "assets/audio/card/male/zhujinqiyuan.mp3",
+      "sha256": "d92c3aa2e32d4f40c875a55b23065b4e4fbceebe4dc6fdadc6210867af1edf4d",
+      "size": 25487
+    },
+    {
+      "path": "assets/audio/card/male/zhuque.mp3",
+      "sha256": "a918d0db16cd591cd3a849ea381fa7d21cade4f4b709bd9386ec5beacaff446d",
+      "size": 10284
+    },
+    {
+      "path": "assets/audio/card/male/zixin.mp3",
+      "sha256": "8f818a274be3bd050bf3514e46210b2e81874507b32b1ad977d604ce8704a027",
+      "size": 6731
+    },
+    {
+      "path": "assets/audio/effect/chicken_you_are_so_beautiful.mp3",
+      "sha256": "a2acec39ee1cb793d94ee1a3e196a8c721a232074b8adeed92c5eadbfd51df43",
+      "size": 854834
+    },
+    {
+      "path": "assets/audio/effect/coin_cost.mp3",
+      "sha256": "154d576bd7a8ad9a35059d0174da6fb875eed2043c7e0bd8388d2be2f2f7538d",
+      "size": 36614
+    },
+    {
+      "path": "assets/audio/effect/coin.mp3",
+      "sha256": "3f5eda952bf9691fccad0fcc05a97f50e7862d156cac3fdb9a6eb7a244448f15",
+      "size": 10074
+    },
+    {
+      "path": "assets/audio/effect/croatian_rhapsody.mp3",
+      "sha256": "c7b1b27bfbf6fb40db0ae932f042e18ac11a2fac3f3ea2b947cd237cf4b29dff",
+      "size": 603013
+    },
+    {
+      "path": "assets/audio/effect/damage_female.mp3",
+      "sha256": "84b808f63b212741ab375e1ed525a060355588126c447f79f0c561f10288d8f0",
+      "size": 18557
+    },
+    {
+      "path": "assets/audio/effect/damage_fire.mp3",
+      "sha256": "49589d2536d8873cf334fa7afde96974eddc5388a58997b53d567d8e94d358cb",
+      "size": 21660
+    },
+    {
+      "path": "assets/audio/effect/damage_fire2.mp3",
+      "sha256": "683fbd5422a07a1e2b39ba5cacbd8bf419277cfd04a3222b6438ee091fc97d15",
+      "size": 24168
+    },
+    {
+      "path": "assets/audio/effect/damage_ice.mp3",
+      "sha256": "050d22c1f3e4780bcd98ad0de85778ca376b50a066a005c3e5f7632c8e842445",
+      "size": 20898
+    },
+    {
+      "path": "assets/audio/effect/damage_ice2.mp3",
+      "sha256": "b6c44ec2fc3cdd3f8a3d5c5227604955ab80351d4f084b4fb765dab2d44cd044",
+      "size": 54485
+    },
+    {
+      "path": "assets/audio/effect/damage_male.mp3",
+      "sha256": "cfb3dd325ec225901180f890be6f64084a982fd52a6ddb1293a0c352090a6918",
+      "size": 26237
+    },
+    {
+      "path": "assets/audio/effect/damage_thunder.mp3",
+      "sha256": "56333824006fd3825246a13051c5025a6cecff71d9ec3d203ccd496789271a84",
+      "size": 20406
+    },
+    {
+      "path": "assets/audio/effect/damage_thunder2.mp3",
+      "sha256": "af2a61e5581943e3d706956fe5427fe262bdfd1ff6b3f4200e32af0e43be3ad4",
+      "size": 14972
+    },
+    {
+      "path": "assets/audio/effect/damage.mp3",
+      "sha256": "c6dd2d96ea09faf959a09171e5c5fcc4f939b9529efac15bbdc40d795bd5abd3",
+      "size": 9121
+    },
+    {
+      "path": "assets/audio/effect/damage2.mp3",
+      "sha256": "74c29b736337a33ae1dc4075e78881d635ef369203d0a41656584bba7e1470d2",
+      "size": 11629
+    },
+    {
+      "path": "assets/audio/effect/die_female.mp3",
+      "sha256": "84b808f63b212741ab375e1ed525a060355588126c447f79f0c561f10288d8f0",
+      "size": 18557
+    },
+    {
+      "path": "assets/audio/effect/die_male.mp3",
+      "sha256": "cfb3dd325ec225901180f890be6f64084a982fd52a6ddb1293a0c352090a6918",
+      "size": 26237
+    },
+    {
+      "path": "assets/audio/effect/discard.mp3",
+      "sha256": "26a3838e743d3dd7b273dae63ffb8148e880af9707cc8a1714be098a6a7854e5",
+      "size": 14214
+    },
+    {
+      "path": "assets/audio/effect/draw.mp3",
+      "sha256": "26a3838e743d3dd7b273dae63ffb8148e880af9707cc8a1714be098a6a7854e5",
+      "size": 14214
+    },
+    {
+      "path": "assets/audio/effect/drawx.mp3",
+      "sha256": "5a83488eac99925e8a377c0c24cbbcbb257abfe246649ae763625bc29616ed95",
+      "size": 27167
+    },
+    {
+      "path": "assets/audio/effect/equip1.mp3",
+      "sha256": "8b57375fda90a2d053fb93edc7f4e6bcefa191c2d1df86712237939e8cf056e4",
+      "size": 1780
+    },
+    {
+      "path": "assets/audio/effect/equip2.mp3",
+      "sha256": "c8ffd7af24ed5d2f9ce555e0073e753a2d42b962b963ccfb5c4042ff757c5f64",
+      "size": 1922
+    },
+    {
+      "path": "assets/audio/effect/equip3.mp3",
+      "sha256": "c959abea7ca6de081f4dcf2b86a978c75f9e936c7086457b09e53fc249d36938",
+      "size": 5378
+    },
+    {
+      "path": "assets/audio/effect/equip4.mp3",
+      "sha256": "c959abea7ca6de081f4dcf2b86a978c75f9e936c7086457b09e53fc249d36938",
+      "size": 5378
+    },
+    {
+      "path": "assets/audio/effect/equip5.mp3",
+      "sha256": "c8ffd7af24ed5d2f9ce555e0073e753a2d42b962b963ccfb5c4042ff757c5f64",
+      "size": 1922
+    },
+    {
+      "path": "assets/audio/effect/hujia_damage_fire.mp3",
+      "sha256": "f781070284426dc5ab23961d7b52d2adb44b187b0b3195aa3eca7ed294c7a6cb",
+      "size": 21248
+    },
+    {
+      "path": "assets/audio/effect/hujia_damage_fire2.mp3",
+      "sha256": "18b6e2c02b78280baf14c3292ba1009dc5141d6d0b906ed50de4f4ddc2750f72",
+      "size": 28160
+    },
+    {
+      "path": "assets/audio/effect/hujia_damage_thunder.mp3",
+      "sha256": "7c8351184ffc6119a8d25fd877b88616d52bdba95cecc83b36f09e2c95a1aa78",
+      "size": 20096
+    },
+    {
+      "path": "assets/audio/effect/hujia_damage_thunder2.mp3",
+      "sha256": "5435651bffbcbfd9fd3479e3f951a51b0cf4dfc66649225c29c238f53aa2eb84",
+      "size": 17408
+    },
+    {
+      "path": "assets/audio/effect/hujia_damage.mp3",
+      "sha256": "06d82b291cd8d8347738094d6043267c2b6785227c0a52ef3693ecea13a6b52e",
+      "size": 12416
+    },
+    {
+      "path": "assets/audio/effect/hujia_damage2.mp3",
+      "sha256": "93fd3aca3a322916455a0867aa5b1197de37cebac05c67efdec4222d04e2c6c6",
+      "size": 18176
+    },
+    {
+      "path": "assets/audio/effect/ignotus.mp3",
+      "sha256": "4ec1789ee9f57d3a84dc5cc0eee5e58dddddbfd7e893ecd478d624ce22f23967",
+      "size": 736760
+    },
+    {
+      "path": "assets/audio/effect/judge.mp3",
+      "sha256": "26a3838e743d3dd7b273dae63ffb8148e880af9707cc8a1714be098a6a7854e5",
+      "size": 14214
+    },
+    {
+      "path": "assets/audio/effect/link_clear.mp3",
+      "sha256": "274fc911097b4af2583804632c907d73dd0465640841dfb3fbd564dbd0857708",
+      "size": 30720
+    },
+    {
+      "path": "assets/audio/effect/link.mp3",
+      "sha256": "4f664e1f6fef3df13c246f9ec8d0f61caabe8626dec6c21ec0424863364b0c3b",
+      "size": 82591
+    },
+    {
+      "path": "assets/audio/effect/lose.mp3",
+      "sha256": "092d104cad09bd6337f0b4cf1e2eefde0ad2ffc21810dd916b7d59403e73cc08",
+      "size": 51135
+    },
+    {
+      "path": "assets/audio/effect/loseHp.mp3",
+      "sha256": "0b52e9b71c70a7497ac764881a808052c4f8d7ff0551949868ee119f9e531240",
+      "size": 3650
+    },
+    {
+      "path": "assets/audio/effect/pigstep.mp3",
+      "sha256": "7eeb9b1304408d4b8c50f98c83657110069bd07a1bfd9cacbec8488b76da51f6",
+      "size": 948874
+    },
+    {
+      "path": "assets/audio/effect/rakshasa_sea_city.mp3",
+      "sha256": "da42ec87e9d67b39aab6ab368d55fe7bd53492f110ba65c5ef61c8421872a24f",
+      "size": 563307
+    },
+    {
+      "path": "assets/audio/effect/recover.mp3",
+      "sha256": "aaa0b1f427b4671843098391369781742915bd289ab97023e182bc3d80386580",
+      "size": 8834
+    },
+    {
+      "path": "assets/audio/effect/sm3dw_overworld.mp3",
+      "sha256": "6b3d5311f51e4598ac0c90654d3815485458b8e3d6e1f02817170ab773a34101",
+      "size": 945740
+    },
+    {
+      "path": "assets/audio/effect/taketori_hishou.mp3",
+      "sha256": "47f16b8704972363a2a35ee79832f6f7aeb67cf2abf63ebe6d3f2f9b4fc146df",
+      "size": 360701
+    },
+    {
+      "path": "assets/audio/effect/throw_egg1.mp3",
+      "sha256": "db163f487efaa01232219c675b74e86852ddec654dcd76112fb7633daa89a0bc",
+      "size": 11667
+    },
+    {
+      "path": "assets/audio/effect/throw_egg2.mp3",
+      "sha256": "9d55defa1aa754a7eb6e05329c5840bfb5bc7d89bb49fc82bfac1fd76b3a5e85",
+      "size": 9160
+    },
+    {
+      "path": "assets/audio/effect/throw_flower1.mp3",
+      "sha256": "fdbc2a1094da5151253d7d000d3e83a673ead24c65d8c83ba90302dfed01f9af",
+      "size": 30894
+    },
+    {
+      "path": "assets/audio/effect/throw_flower2.mp3",
+      "sha256": "9289f26f8ba6cd9fbcfbb1d09e22ec80cf1ddd5ba96aa27a3f7b2e35472992b5",
+      "size": 35491
+    },
+    {
+      "path": "assets/audio/effect/throw_shoe1.mp3",
+      "sha256": "8138c317bc4cf6e992b20f9ef8d8db8a3f6cfec2f7832b36b7913da5c9a36d5d",
+      "size": 6949
+    },
+    {
+      "path": "assets/audio/effect/throw_shoe2.mp3",
+      "sha256": "a9458a53c9cf6ed998c3792e12d26eb332eec6f125c18a31fec9cc409d8c32c3",
+      "size": 6181
+    },
+    {
+      "path": "assets/audio/effect/throw_wine1.mp3",
+      "sha256": "4985b71be2daf0d9e76a633dd9ab7457093fca606e8db2f402acfc329a721184",
+      "size": 16030
+    },
+    {
+      "path": "assets/audio/effect/throw_wine2.mp3",
+      "sha256": "17981e92df383bf84d72c2a327f1f1f53363edb9654951062416598d2a200428",
+      "size": 31141
+    },
+    {
+      "path": "assets/audio/effect/tie.mp3",
+      "sha256": "42ab382a80924708463863d2ae6b75ca43d89b06a6f0cb7dec424f66deb19c5a",
+      "size": 13943
+    },
+    {
+      "path": "assets/audio/effect/tori_no_uta.mp3",
+      "sha256": "448513f6554faa4bdf497fce1a494127ad9bab3263fd2f613156a97d57dbd2fa",
+      "size": 238082
+    },
+    {
+      "path": "assets/audio/effect/win.mp3",
+      "sha256": "dd04b6bd13c23b67dde5210c6815baa4dd8d0de06ac70b9752df0ba9c58a0594",
+      "size": 37728
+    },
+    {
+      "path": "assets/audio/voice/dante/D_FastTickTok.wav",
+      "sha256": "9b2b0f29e4186c34049089d5926023b21fe70ef6bf328fd9fc04f964afc04a27",
+      "size": 761900
+    },
+    {
+      "path": "assets/audio/voice/dante/SFX_Dante_Chain.wav",
+      "sha256": "02ef15e84b31a8a5a9f6a3654484380c8539208aca308b1bf5b3559722ee65e8",
+      "size": 1152044
+    },
+    {
+      "path": "assets/audio/voice/dante/SFX_Hit_Dante_Head.wav",
+      "sha256": "6e4ba0873b4560168bd96a3cd2a466ad1e29b8d0121d2c0db3ce1805636fcac1",
+      "size": 428252
+    },
+    {
+      "path": "assets/audio/voice/dante/UI_ClockMove_1.wav",
+      "sha256": "b32000e5f9085306302d2c731b560d4c7078d613385114629422dc113ae343aa",
+      "size": 309300
+    },
+    {
+      "path": "assets/audio/voice/dante/UI_ClockMove_2-1.wav",
+      "sha256": "bc03dac92b663cd9329a3819dc6652122c1eaf23f944b6b042899f27e2438c8c",
+      "size": 119412
+    },
+    {
+      "path": "assets/audio/voice/dante/UI_ClockMove_2-2.wav",
+      "sha256": "50f490e64d07b0fb25308e5b3b28bd7355ad0f14caf22d6ea41354206ebf5f05",
+      "size": 118152
+    },
+    {
+      "path": "assets/audio/voice/donquixote/battle_defeat_10301_1.wav",
+      "sha256": "7816d4c3674483fb75afee20158a7db73ddc6f9629f53b1cc7b3aad381bae72c",
+      "size": 252972
+    },
+    {
+      "path": "assets/audio/voice/donquixote/battle_endcommand_10301_1.wav",
+      "sha256": "53512c096ed82b4bafb389a07f6d699a27bc3e138802d6198e636031d6e5b657",
+      "size": 80428
+    },
+    {
+      "path": "assets/audio/voice/donquixote/battle_select_10301_1.wav",
+      "sha256": "3b68f47a9a1ada502152a194a5dbb0ffce8e3ccc1552284baeec4a49b4186379",
+      "size": 92716
+    },
+    {
+      "path": "assets/audio/voice/donquixote/battleentry_10301_1.wav",
+      "sha256": "845ae3479bdab4c44b1ca5f012555fd1d197af93752aafc59a63dbd9efae8469",
+      "size": 107564
+    },
+    {
+      "path": "assets/audio/voice/donquixote/formation_10301_1.wav",
+      "sha256": "10c514b2756c796144bbd3131454e35349247f680646b72c4d92e67af020fc9f",
+      "size": 90156
+    },
+    {
+      "path": "assets/audio/voice/faust/battle_allydead_10201_1.wav",
+      "sha256": "5b3926844cb19c6ed49de34592237a70a20378014c2959503aceda4150daeb19",
+      "size": 72748
+    },
+    {
+      "path": "assets/audio/voice/faust/battle_defeat_10201_1.wav",
+      "sha256": "f90584517df3853d847f13035698bb0f5c70e7002256f1a560fe6f4eafd802e4",
+      "size": 106028
+    },
+    {
+      "path": "assets/audio/voice/faust/battle_endcommand_10201_1.wav",
+      "sha256": "736a4f476618ca61b68dedd18b535f8aa9a24e668d7859bb4775ed79979c50fe",
+      "size": 86060
+    },
+    {
+      "path": "assets/audio/voice/faust/battleentry_10201_1.wav",
+      "sha256": "c0b46801e203763323225b00887827ef4b9270dd1dc4752af6d7e042ad08cab1",
+      "size": 119340
+    },
+    {
+      "path": "assets/audio/voice/faust/choice_fail_n_10201_1.wav",
+      "sha256": "e27e9779294c48ec85a29f345408f43516b7fa72ee60db236fdb8bbffe861c61",
+      "size": 102444
+    },
+    {
+      "path": "assets/audio/voice/faust/get_10201_1.wav",
+      "sha256": "d52120e8d59bb7017c2f1549c1895635030967ed327816e56598e804427ee235",
+      "size": 321580
+    },
+    {
+      "path": "assets/audio/voice/gregor/battle_allydead_11201_1.wav",
+      "sha256": "6a0347ce9a0f6821dda09617ea51de9c387222a81eb31e05c782098e01567250",
+      "size": 233004
+    },
+    {
+      "path": "assets/audio/voice/gregor/battle_clear_ex_11201_1.wav",
+      "sha256": "cff44f63ced0cc987e5e1eb39cbe8fcc91310bfd19b8e0a43e21befbe6e33776",
+      "size": 235052
+    },
+    {
+      "path": "assets/audio/voice/gregor/battle_defeat_11201_1.wav",
+      "sha256": "f764a051fcad9ed0b3a236fa23ffe433878398ab407ab626768beb951c8816a8",
+      "size": 320044
+    },
+    {
+      "path": "assets/audio/voice/gregor/battle_endcommand_11201_1.wav",
+      "sha256": "adb37673cf6801451f6598d83d499aa84cbd428236117f6a30a6a6ef2c193ede",
+      "size": 48684
+    },
+    {
+      "path": "assets/audio/voice/gregor/battle_enemy_break_11201_1.wav",
+      "sha256": "d43a4a55bcae503e2ef8aac36bb43f6a97605a0101545fc9aaef9b5bac06748b",
+      "size": 141356
+    },
+    {
+      "path": "assets/audio/voice/gregor/choice_fail_n_11201_1.wav",
+      "sha256": "81484e44f6846307e781a551ef5f9d5852c56ff863c40bb6417987379e638479",
+      "size": 179756
+    },
+    {
+      "path": "assets/audio/voice/gregor/get_11201_1.wav",
+      "sha256": "a669df5a4a79903c7c4981cd8c912d455de9df47d7edeec3b0cddcddd696ac45",
+      "size": 363564
+    },
+    {
+      "path": "assets/audio/voice/heathcliff/battle_clear_ex_10701_1.wav",
+      "sha256": "57b9051c46c7ba335b71e3ed9a9f1443dc46f86e8d82e71035dff6eb91d400fc",
+      "size": 245292
+    },
+    {
+      "path": "assets/audio/voice/heathcliff/battle_defeat_10701_1.wav",
+      "sha256": "9e9e718da42ff0dba3a8c2207e1c8a12acf23c60ea4edb52f33728cce6d0e21a",
+      "size": 271404
+    },
+    {
+      "path": "assets/audio/voice/heathcliff/battle_endcommand_10701_1.wav",
+      "sha256": "f3c7237eaa8058f850f843885062c6906941581ae8a4235c11338a7f372d83ec",
+      "size": 44588
+    },
+    {
+      "path": "assets/audio/voice/heathcliff/battle_kill_10701_1.wav",
+      "sha256": "97f37ecc10d071fe99aa47369e525b8ca7ff2d928af45f634097171751130a7e",
+      "size": 44076
+    },
+    {
+      "path": "assets/audio/voice/heathcliff/battleentry_10701_1.wav",
+      "sha256": "7ff54a6dd48b7b9bd8341525991888ed27a47dd1895745c45824a46e8e103dbc",
+      "size": 134700
+    },
+    {
+      "path": "assets/audio/voice/honglu/battle_defeat_10601_1.wav",
+      "sha256": "a8d17cde2e9a0383385c5c7e4f12caf24037b88e992fff67376af84f84a8ffbc",
+      "size": 193580
+    },
+    {
+      "path": "assets/audio/voice/honglu/battle_enemy_break_10601_1.wav",
+      "sha256": "ed906779b7a834ecf67fba11e4098c97be7fb63511c1b7ae469d55b21f3e700f",
+      "size": 125996
+    },
+    {
+      "path": "assets/audio/voice/honglu/battle_kill_10601_1.wav",
+      "sha256": "d3cab74adbf9db5597721697ce91c771f16cb97e81ba2ab59150929bb58826a3",
+      "size": 77356
+    },
+    {
+      "path": "assets/audio/voice/honglu/battleentry_10601_1.wav",
+      "sha256": "a6900722d1e40a3bf4cadd4db4c96d1ec1df7fc3c135457be43d9dc200a2a547",
+      "size": 124460
+    },
+    {
+      "path": "assets/audio/voice/honglu/choice_success_p_10601_1.wav",
+      "sha256": "867ef4d83a56cb23f95da81c4c90f916d11e85482954e463c5a3986b5b9faa92",
+      "size": 156204
+    },
+    {
+      "path": "assets/audio/voice/honglu/get_10601_1.wav",
+      "sha256": "26da878507d49e23be69252201aeb8f05e8c4d53ddff9212ecac3ac520bf73da",
+      "size": 184876
+    },
+    {
+      "path": "assets/audio/voice/ishmael/battle_defeat_10801_1.wav",
+      "sha256": "9dc5fa1821979ff19720e47e254382c911398005436a948cc0a52410e9e88b55",
+      "size": 246316
+    },
+    {
+      "path": "assets/audio/voice/ishmael/battle_endcommand_10801_1.wav",
+      "sha256": "4636627ecd24d75c85dbecd9eff6a66655eddb592719b44ad6c10a9ab6cd5061",
+      "size": 129068
+    },
+    {
+      "path": "assets/audio/voice/ishmael/battle_enemy_break_10801_1.wav",
+      "sha256": "3ce1514875aa7ae7beaf9e24260db37d78ea0fae063d174e321bd86aeb82d717",
+      "size": 105516
+    },
+    {
+      "path": "assets/audio/voice/ishmael/battle_kill_10801_1.wav",
+      "sha256": "e10bfb1397da5e7cac29b0ffaee907c46d0a6667ae02225bd7a09ff2d4a89428",
+      "size": 83500
+    },
+    {
+      "path": "assets/audio/voice/ishmael/battle_select_10801_1.wav",
+      "sha256": "ccb9d445aab6d54fb6e543143044d204406830cf2b928733703eb9423eebf645",
+      "size": 123436
+    },
+    {
+      "path": "assets/audio/voice/ishmael/battleentry_10801_1.wav",
+      "sha256": "629796308a3b72284a7a643e3a423073c4339d02b5e641cb90114985036a50ee",
+      "size": 155692
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D301B-24.wav",
+      "sha256": "1836726009cf14f9175a5d6eca0be826f327450aee692b87257148ad601626eb",
+      "size": 405548
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D309B-03.wav",
+      "sha256": "77468140ca1ffed6d869ff8d03b9b64db06a711a26c51e51c366b943f5bf7613",
+      "size": 370732
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D309B-04.wav",
+      "sha256": "48fe39222271e174417e189348b88f3e86a82618f3d62c61c986ce897ec5cba6",
+      "size": 217132
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D309B-11.wav",
+      "sha256": "9e0449d895d39cf97bdc51125e39c62e690e06e39618fd0cee2778f86c6a1037",
+      "size": 409644
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D309I1-31.wav",
+      "sha256": "2ffdb21a03848fb80c11122e735d9c7ec43be13d8e1e047a53a1d54137a0b4bb",
+      "size": 315948
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D309I2-16.wav",
+      "sha256": "f735fc4d892f15057703e544c30fbaadced8d90201a77752818220c0cc836d22",
+      "size": 669740
+    },
+    {
+      "path": "assets/audio/voice/kromer/3D309I2-17.wav",
+      "sha256": "9891fb0aa27b576a1ac3a7af20ea40bb2052260ee9e066d5a3a53244f109e622",
+      "size": 667180
+    },
+    {
+      "path": "assets/audio/voice/kromer/S317B-31.wav",
+      "sha256": "abeeaeca323dbff3402767efa549ee17381d206de918fae30c703b7221fd16e2",
+      "size": 449580
+    },
+    {
+      "path": "assets/audio/voice/kromer/S317B-62.wav",
+      "sha256": "1190db8669d6aeb982df63581e9937ca833598f76e0b86eed3b31ca8c87280e6",
+      "size": 371244
+    },
+    {
+      "path": "assets/audio/voice/meursault/battle_clear_10501_1.wav",
+      "sha256": "36fa542feb06d11cfe935bc574ed115189234ddc1827650b5ee4f419d3b977c7",
+      "size": 144428
+    },
+    {
+      "path": "assets/audio/voice/meursault/battle_defeat_10501_1.wav",
+      "sha256": "e1df5372701dd8f0dba9728dfb6cb601c78a1626fd7de82a7fe3d2559c2211f0",
+      "size": 146988
+    },
+    {
+      "path": "assets/audio/voice/meursault/battle_endcommand_10501_1.wav",
+      "sha256": "f9b65e2cfe66997278236945e1f15d8460cdaa7038b86e113d2544a3c2ea27f9",
+      "size": 111148
+    },
+    {
+      "path": "assets/audio/voice/meursault/battle_enemy_break_10501_1.wav",
+      "sha256": "9f29e5778081bc793e0c7e744ce75ad9f70d131b8722d4990e4dc62ab8f8bc63",
+      "size": 99372
+    },
+    {
+      "path": "assets/audio/voice/meursault/battle_select_10501_1.wav",
+      "sha256": "48df87c300936b3092cc26d6746e3aca9f4e6d61da3feb731bb83e276a07f98f",
+      "size": 154668
+    },
+    {
+      "path": "assets/audio/voice/meursault/choice_success_p_10501_2.wav",
+      "sha256": "2d11a1bb800fdcf1ce80bb3b5b840cad70454c988ee7c40fa9a5b18172365c9d",
+      "size": 43564
+    },
+    {
+      "path": "assets/audio/voice/outis/battle_defeat_11101_1.wav",
+      "sha256": "9a42f70cd2cac85a037bc8befd09616f5fd959743c640df5535dcb636d72df69",
+      "size": 193580
+    },
+    {
+      "path": "assets/audio/voice/outis/battle_endcommand_11101_1.wav",
+      "sha256": "a24a55b732ef0f450c7d1558dfa8a11248793e2b2e6a4205e11c61f688330f5a",
+      "size": 78380
+    },
+    {
+      "path": "assets/audio/voice/outis/battle_enemy_break_11101_1.wav",
+      "sha256": "ee7192a47d2dc58624917d02794fc8aafd0320f567ed01d1f613584e4df6e79e",
+      "size": 81964
+    },
+    {
+      "path": "assets/audio/voice/outis/battleentry_11101_1.wav",
+      "sha256": "4922e14ce9914021de9b896bd3797277509b8d03928f45697a7399d98b7ee970",
+      "size": 138284
+    },
+    {
+      "path": "assets/audio/voice/outis/formation_11101_1.wav",
+      "sha256": "4129d1f14a5e74311d00bf29b7670e0ea719b1ead9d65ead7fd2ecc5fe605e6b",
+      "size": 82476
+    },
+    {
+      "path": "assets/audio/voice/outis/smalltalk_11101_3.wav",
+      "sha256": "2c048f350a7b13790368b321d1076c8ac1a18e05d7419d0a3d0465aaadaaa51d",
+      "size": 450604
+    },
+    {
+      "path": "assets/audio/voice/rodion/battle_clear_ex_10901_1.wav",
+      "sha256": "fe064476f55951f42942dbdacb12a6196dd1a1e3d71600e0af1b91a3d61811d7",
+      "size": 206892
+    },
+    {
+      "path": "assets/audio/voice/rodion/battle_defeat_10901_1.wav",
+      "sha256": "4cb67d3926039291d9da26a99fe2cfd6f60b09b7c1917d0970ebe8cc9b65dbd2",
+      "size": 178220
+    },
+    {
+      "path": "assets/audio/voice/rodion/battle_endcommand_10901_1.wav",
+      "sha256": "1d88540fc39780eac2766f6085fed15a6f025f20c6a8932548840376cc7a52af",
+      "size": 81452
+    },
+    {
+      "path": "assets/audio/voice/rodion/battleentry_10901_1.wav",
+      "sha256": "382c68b06890848c4f6c3e396d8f34e72ecf9b03ecc08258ae53df8f09eb7f32",
+      "size": 125996
+    },
+    {
+      "path": "assets/audio/voice/rodion/choice_fail_n_10901_1.wav",
+      "sha256": "6a9cb36c9abea0a47c1c7916ffd562a065d9bbf749c4857a4c4319d8cd1708be",
+      "size": 144428
+    },
+    {
+      "path": "assets/audio/voice/rodion/choice_success_p_10901_1.wav",
+      "sha256": "9dcc67163242aa595ed263bd69150e9348157977b03be167e4166e98b0569dc7",
+      "size": 127020
+    },
+    {
+      "path": "assets/audio/voice/rodion/neglect_10901_1.wav",
+      "sha256": "52c061b55c2aa61953edf7b0cc25840d3ed2bfea95f597a37ccbfa02478d68d1",
+      "size": 221740
+    },
+    {
+      "path": "assets/audio/voice/ryoshu/battle_clear_ex_10401_1.wav",
+      "sha256": "533a38aa2a649f1ee2c31cf35992cc494e5cb513776b094578a8c168b9a2d62d",
+      "size": 267820
+    },
+    {
+      "path": "assets/audio/voice/ryoshu/battle_defeat_10401_1.wav",
+      "sha256": "b5c6b11c295bda5c5ee80f2ae194a8bb94d2891b4a88149d3d2377c701211529",
+      "size": 398380
+    },
+    {
+      "path": "assets/audio/voice/ryoshu/battle_endcommand_10401_1.wav",
+      "sha256": "9110d8c06c2688993219b4936b3079170cb14309b4f7c55934ec61fdfd867be9",
+      "size": 104492
+    },
+    {
+      "path": "assets/audio/voice/ryoshu/battle_select_10401_1.wav",
+      "sha256": "8a286782168da991df3e5c76123ec01857a4fbe6d22fe6937dc88b77f2eef38f",
+      "size": 87084
+    },
+    {
+      "path": "assets/audio/voice/ryoshu/choice_success_p_10401_2.wav",
+      "sha256": "c16661f16fe5cbba1e421622b601a48fe398ed2c75617c542b95a3642da1aa58",
+      "size": 135724
+    },
+    {
+      "path": "assets/audio/voice/ryoshu/formation_10401_1.wav",
+      "sha256": "956db7047bd982032d204234ccb67141026544e44d12f9a2a74000abc4819783",
+      "size": 81964
+    },
+    {
+      "path": "assets/audio/voice/sinclair/battle_allydead_11001_1.wav",
+      "sha256": "c0275077f420d86a32f1389a873efe046e548c607d922bdbdccf61763e281df1",
+      "size": 160300
+    },
+    {
+      "path": "assets/audio/voice/sinclair/battle_defeat_11001_1.wav",
+      "sha256": "7f7adef163f6f0c2a3bc65e543de47fc7278fee1c77061973aa4682daf7db130",
+      "size": 391724
+    },
+    {
+      "path": "assets/audio/voice/sinclair/battle_endcommand_11001_1.wav",
+      "sha256": "d24c9b03c79477f46fc51d94a56caf65c21e6f418e38d7316ad390af3116c310",
+      "size": 70700
+    },
+    {
+      "path": "assets/audio/voice/sinclair/battle_enemy_break_11001_1.wav",
+      "sha256": "21eb9c504369b779c84274d2bd2f74cd5f3d72782e7426c6f2fab9690cdc2dd4",
+      "size": 100396
+    },
+    {
+      "path": "assets/audio/voice/sinclair/choice_success_p_11001_1.wav",
+      "sha256": "bc4a936bd29507646c6e44c4a9fbe27ab0ab9c17da1faaa5a7764a3dcbb64b98",
+      "size": 154668
+    },
+    {
+      "path": "assets/audio/voice/sinclair/formation_11001_1.wav",
+      "sha256": "e82a90bf8208ebc4990fd9ae4050347a2389fc69278f53b449b5a7a8408f3497",
+      "size": 349228
+    },
+    {
+      "path": "assets/audio/voice/yisang/battle_defeat_10101_1.wav",
+      "sha256": "d79a5c665ff23a417f13a2d98ba41ba698bcf45d551c4a25800ac28acc346095",
+      "size": 151084
+    },
+    {
+      "path": "assets/audio/voice/yisang/battle_endcommand_10101_1.wav",
+      "sha256": "d3e012543c95aa96cadf468635f9b47475ce0e2610d0ce4ad67b14b33ab1982e",
+      "size": 91180
+    },
+    {
+      "path": "assets/audio/voice/yisang/battleentry_10101_1.wav",
+      "sha256": "097c8647a3ffebd2754debdaaced8f1da4d1a7248e284235705a88d3a009ed0d",
+      "size": 99372
+    },
+    {
+      "path": "assets/audio/voice/yisang/formation_10101_1.wav",
+      "sha256": "0351892ff2b2027d0d9d9904460ca4c721daae62e94245b4086d349885ad1d67",
+      "size": 57900
+    },
+    {
+      "path": "assets/audio/voice/yisang/lobby_night_10101_1.wav",
+      "sha256": "a0e1e644947f439e133f365af543c34c8434dc0c3dac2f5f78f7cf842950b3c8",
+      "size": 261676
+    },
+    {
+      "path": "assets/audio/voice/yisang/neglect_10101_1.wav",
+      "sha256": "a4064ba50a623ba524f9c8f03d9bc026550236b800877820d456c4f71a7d31d3",
+      "size": 230956
+    },
+    {
+      "path": "assets/bg/cardback.png",
+      "sha256": "5ee4fcabf61d3a5751f7375ce6abdef8debf13312ab9076cba3fd9a9efb2d0c7",
+      "size": 146017
+    },
+    {
+      "path": "assets/bg/lobby_bg.jpg",
+      "sha256": "88366b2e09b6d67401a911db5e43ed0141d531aab3e88956e7a844e9428d8298",
+      "size": 668092
+    },
+    {
+      "path": "assets/bg/table_bg.jpg",
+      "sha256": "88366b2e09b6d67401a911db5e43ed0141d531aab3e88956e7a844e9428d8298",
+      "size": 668092
+    },
+    {
+      "path": "assets/bg/table_yijiang.jpg",
+      "sha256": "033edd4b07a389cc73601aa6b99d1f0b2e481fabc94e7f1e843bf67fc04556d6",
+      "size": 796599
+    },
+    {
+      "path": "assets/btn_cancel-BYGeMxuU.svg",
+      "sha256": "271dc0aef9a4b6c917dfc53515c1541606ff5ec3874eb9db65e5cffe59785e3b",
+      "size": 976
+    },
+    {
+      "path": "assets/btn_confirm-BvWCCLzf.svg",
+      "sha256": "48827d1c03dadb337e3bad6c139dac55f573fb6c2701e118a4066cb06a808f31",
+      "size": 968
+    },
+    {
+      "path": "assets/btn_disabled-CqGb2l-9.svg",
+      "sha256": "c290d5c93513a2a0d80b87a25a438e785438c85d2051a83062c2943fdca5f7c3",
+      "size": 587
+    },
+    {
+      "path": "assets/button_normal-NyApV0t3.png",
+      "sha256": "44dc95e3ba9fd568361d105259feaaee9045a25ad35240708f4398d4192a6cee",
+      "size": 5124
+    },
+    {
+      "path": "assets/button-cpYiAbe3.png",
+      "sha256": "f91f4ac79168ecd81803fe23fb786d74bec6810b7638e0b4d26e29a2caac9478",
+      "size": 9131
+    },
+    {
+      "path": "assets/characters/dante.jpg",
+      "sha256": "8cd20120d8ae47af65d8a38198ce1572374cb3aaf4af5af6be28aa34aaef3adc",
+      "size": 50872
+    },
+    {
+      "path": "assets/characters/donquixote.jpg",
+      "sha256": "fca0e7d887fcda61172b06f92dad99c6abddbed145a421c99ccd6e4f4a1bed36",
+      "size": 115436
+    },
+    {
+      "path": "assets/characters/faust.jpg",
+      "sha256": "5f488a7ea1dcb2f888360bbd6c07c559543a778ac55e452cbf0427f33ee66268",
+      "size": 78740
+    },
+    {
+      "path": "assets/characters/gregor.jpg",
+      "sha256": "41a493cae67fb89dee747cccb100d9a15ef40a7a5b423d920d02b309e793dfcb",
+      "size": 93698
+    },
+    {
+      "path": "assets/characters/heathcliff.jpg",
+      "sha256": "5b9784ce5f89e8f42c025d3848b26a330a4b9964d841bcc250f8fd47f5d9c5ed",
+      "size": 109234
+    },
+    {
+      "path": "assets/characters/honglu.jpg",
+      "sha256": "6a87572b3e3e67f4a6231bcfc4d982d9c1893854e0f83d32919f8e60779f0be0",
+      "size": 102042
+    },
+    {
+      "path": "assets/characters/ishmael.jpg",
+      "sha256": "56922a9d0648a1f6cd32d5b9d9c4b35e771bcadc36707abca37e8ffe3048e183",
+      "size": 105350
+    },
+    {
+      "path": "assets/characters/kromer.jpg",
+      "sha256": "c41129b3a371319156466446df8c3284f86dcc87d4e61845e20b21e93f0021a6",
+      "size": 373921
+    },
+    {
+      "path": "assets/characters/meursault.jpg",
+      "sha256": "da836e779dd09aca2da8dcf73732e5c7bdfb6eb959a9c49de68f67a7d3c9a0f6",
+      "size": 87675
+    },
+    {
+      "path": "assets/characters/outis.jpg",
+      "sha256": "267123ac1a178e61c57591eb9ebaee9ee5eb5c304ef219abdb9d651c9c4c3b9e",
+      "size": 85727
+    },
+    {
+      "path": "assets/characters/rodion.jpg",
+      "sha256": "37901239794dd86209bd5d9b292db981b1992a1e4adb5cf2bb4d6cf62455d66b",
+      "size": 103609
+    },
+    {
+      "path": "assets/characters/ryoshu.jpg",
+      "sha256": "da51d3266ac19b1d7e6ec618463c910bc82c0a3a8a53c26c31823e9854fb4909",
+      "size": 79860
+    },
+    {
+      "path": "assets/characters/sinclair.jpg",
+      "sha256": "9c7877f13d6a1f845cb15b937ee5f93dfe307906e75fc84b3957495e8e62c16d",
+      "size": 82329
+    },
+    {
+      "path": "assets/characters/yisang.jpg",
+      "sha256": "c123f55b1cc1366b7250134786f3db4d380f18fa82293304de5fe4a368f3c6b0",
+      "size": 88613
+    },
+    {
+      "path": "assets/choice_box-BoHilj8X.svg",
+      "sha256": "c8e77ade130bac98b309429b157d42bcbd9cfd6d8602761e517c4787e50d1760",
+      "size": 597
+    },
+    {
+      "path": "assets/decade/audio/BtnSure.mp3",
+      "sha256": "fcef3008c1971ecdf6c19849f02b8beffd7bf1f30806b4f604fbf87ed17d282e",
+      "size": 7680
+    },
+    {
+      "path": "assets/decade/audio/card_click.mp3",
+      "sha256": "913dad0cac8d9c618740ee9428f6b2a88e733f4bb0e43a0a3b908cbb4c226a41",
+      "size": 14400
+    },
+    {
+      "path": "assets/decade/audio/game_start.mp3",
+      "sha256": "303da63c91e77646012d0fff970e2d1056ded7b9ee3118a7a5518c6ae649a0cf",
+      "size": 37306
+    },
+    {
+      "path": "assets/decade/audio/GameShowCard.mp3",
+      "sha256": "23acedaecb304e35e11c08e284493ea47c99d21986f48f478ee5be828bb56b54",
+      "size": 10560
+    },
+    {
+      "path": "assets/decade/audio/hpLossSund.mp3",
+      "sha256": "2807537012b3feeda65559ff19c540e9d2fd8678a58d75a4e632b06dbbcee64a",
+      "size": 37530
+    },
+    {
+      "path": "assets/decade/audio/kill_effect_sound.mp3",
+      "sha256": "67bc4a8ee03f835b123e68164a5d67c79e9aa1ba8d10604048747d227d75db9a",
+      "size": 59559
+    },
+    {
+      "path": "assets/decade/audio/seatRoundState_start.mp3",
+      "sha256": "ef40efc21aa964bb08878e3b2ccbdc28418ca782d24823f8b524794cf314dacc",
+      "size": 24450
+    },
+    {
+      "path": "assets/decade/audio/SkillBtn.mp3",
+      "sha256": "1264bedc3d18c8c33373a1caf78c59b3aa1a2be8123f9efe80cdaaccaff25652",
+      "size": 8640
+    },
+    {
+      "path": "assets/decade/card-skins-online/bagua.jpg",
+      "sha256": "961bb2799255d90b67812b7e50015e50df4c770546a1e613bd46b0bf2d79e30c",
+      "size": 6812
+    },
+    {
+      "path": "assets/decade/card-skins-online/baiyin.jpg",
+      "sha256": "0f0ac42ae183ed63c124ecf0c740d91a4612b3fadff7c2d8c0c8b6dc9cb9930b",
+      "size": 7479
+    },
+    {
+      "path": "assets/decade/card-skins-online/bingliang.jpg",
+      "sha256": "0091e8eda989c1df58c4228ef47073e38e92a2ebf0629dc5b535ac63e0043d87",
+      "size": 7874
+    },
+    {
+      "path": "assets/decade/card-skins-online/caoying_basic.jpg",
+      "sha256": "5e4b7195d198059ceeff113d629a78efb7406bb6826b4d6f97e003121ccce7dd",
+      "size": 8755
+    },
+    {
+      "path": "assets/decade/card-skins-online/caoying_equip.jpg",
+      "sha256": "a1ca4814b181ca4b75fff5b5b436e8987ed819d7887edcf6caa35033fa403cd8",
+      "size": 8565
+    },
+    {
+      "path": "assets/decade/card-skins-online/caoying_trick.jpg",
+      "sha256": "a2a98c9ad862ee70e015f0d9eedde7fe3c48174733bcf15b950c2909a3fbc5a2",
+      "size": 9056
+    },
+    {
+      "path": "assets/decade/card-skins-online/chitu.jpg",
+      "sha256": "ee08e4caa61d26ff21ea449d1f589b323dc5c8580ad8abf9959d265cd27a236c",
+      "size": 7420
+    },
+    {
+      "path": "assets/decade/card-skins-online/chixueqingfeng.jpg",
+      "sha256": "66cd67ac5a3201cb49b8e19be22dede37578c0a4f76f369bf51fb766865d02fa",
+      "size": 8729
+    },
+    {
+      "path": "assets/decade/card-skins-online/cixiong.jpg",
+      "sha256": "0ada3ccbe99c8b0598cd215633d346368445a70c35da052d626554efc1d9579d",
+      "size": 7451
+    },
+    {
+      "path": "assets/decade/card-skins-online/dagongche.jpg",
+      "sha256": "7dd8a056193182f6adf5e6e044104398344b8cf64f52b74e2793710025631390",
+      "size": 6767
+    },
+    {
+      "path": "assets/decade/card-skins-online/dawan.jpg",
+      "sha256": "2df1fa70f5d41d222538ad5b28b0baae49388c2befae2102c32dd1447e72e813",
+      "size": 8149
+    },
+    {
+      "path": "assets/decade/card-skins-online/dilu.jpg",
+      "sha256": "1db05711297296006a9bd19ebf04652f7d4c49bdd72589deaefcc0e5b4a7ea71",
+      "size": 7257
+    },
+    {
+      "path": "assets/decade/card-skins-online/fangtian.jpg",
+      "sha256": "baac6548e97b642c59892a2ba91bd61e59aa2cadd440c54c809ff07b5c19ed78",
+      "size": 6627
+    },
+    {
+      "path": "assets/decade/card-skins-online/feilongduofeng.jpg",
+      "sha256": "6bb3b43700fe132931c1d3049d5480447de71e8fa46f002dc63ea363d1905026",
+      "size": 9649
+    },
+    {
+      "path": "assets/decade/card-skins-online/guanshi.jpg",
+      "sha256": "26d13be432dd913cd8e50bfafa18c3901b6d249c60fae22e81fa333e3ec92c2f",
+      "size": 6182
+    },
+    {
+      "path": "assets/decade/card-skins-online/guding.jpg",
+      "sha256": "fd1eab8900f5f2647d62cfd218f5f9728661f4234491db8e00db2710dfa7d00d",
+      "size": 6200
+    },
+    {
+      "path": "assets/decade/card-skins-online/guofengyupao.jpg",
+      "sha256": "0fc99d36639e4ed70bafeb94b64555361c59cc8efcffffb04336d61f46a4efc9",
+      "size": 8920
+    },
+    {
+      "path": "assets/decade/card-skins-online/guohe.jpg",
+      "sha256": "0c77910396556c26ece06d70d4c0d6dfb66e8d55fb5d33f7470da9204651f0cf",
+      "size": 7430
+    },
+    {
+      "path": "assets/decade/card-skins-online/hanbing.jpg",
+      "sha256": "3b5bf077e89855312f7c77d2f1d5673720d976710c6cc901a3cd35ab4a38dcfd",
+      "size": 6573
+    },
+    {
+      "path": "assets/decade/card-skins-online/hongmianbaihuapao.jpg",
+      "sha256": "6dab5d7da45dd519dd183654e3004bafab291c23b8637352946ce01b1f7f37d4",
+      "size": 8484
+    },
+    {
+      "path": "assets/decade/card-skins-online/hualiu.jpg",
+      "sha256": "c04ba6cafe018cf7f58353a366beec223ae78164edfec380ea6e67d4aebb0ec7",
+      "size": 7779
+    },
+    {
+      "path": "assets/decade/card-skins-online/huogong.jpg",
+      "sha256": "27aaebfc2a6fc4720753fc008c33baa4d4d44b3306619f0753348fb4d9635bef",
+      "size": 8055
+    },
+    {
+      "path": "assets/decade/card-skins-online/jiedao.jpg",
+      "sha256": "cb2c3dc2591ab490a8a41ad6523a30c588b28b0a0ed67facf369ff387e101282",
+      "size": 6819
+    },
+    {
+      "path": "assets/decade/card-skins-online/jingxiangshengshi.jpg",
+      "sha256": "3b746668b5a4b2b7222978ec33e8e0a57cf62edc5377d4caec026fad1d00c6a6",
+      "size": 15014
+    },
+    {
+      "path": "assets/decade/card-skins-online/jiu.jpg",
+      "sha256": "170b9a4c9ffde276f40aab52bde3dad7ebc949a2e0d8534718c7e4a752aa8093",
+      "size": 8816
+    },
+    {
+      "path": "assets/decade/card-skins-online/juedou.jpg",
+      "sha256": "9baedb8161bf823dc76ce787bd31eea01e4712704ac89f2dc178b956440ca371",
+      "size": 8441
+    },
+    {
+      "path": "assets/decade/card-skins-online/jueying.jpg",
+      "sha256": "26a16337667eb6e1e1dc5e371213d5c9569832f94923c02b4148f5cda90d5a0e",
+      "size": 6668
+    },
+    {
+      "path": "assets/decade/card-skins-online/kaihua.jpg",
+      "sha256": "0d4aaaf95ca389812dbf9f8b121796e5a9fe88850feaf247e61867d9a6872fa2",
+      "size": 7613
+    },
+    {
+      "path": "assets/decade/card-skins-online/khquanjiux.jpg",
+      "sha256": "38b7cebdffe56657536e99a4ea95e0ff5f81ac5012a9385a79ae472e36bb2fc5",
+      "size": 7024
+    },
+    {
+      "path": "assets/decade/card-skins-online/lebu.jpg",
+      "sha256": "bc6bc54ece9e1cf24a751c17df47171057e49f460f3e380e5819b86b7f24d00e",
+      "size": 8384
+    },
+    {
+      "path": "assets/decade/card-skins-online/linglongshimandai.jpg",
+      "sha256": "fc43f5921ee0f623cce3fc62df73cc7b0e4bb1936e0d77500f858da041740a65",
+      "size": 8826
+    },
+    {
+      "path": "assets/decade/card-skins-online/muniu.jpg",
+      "sha256": "958c7a914759d6ad96daac6cf5cf44740e4fd39fc808394af616e25efe9fae90",
+      "size": 7699
+    },
+    {
+      "path": "assets/decade/card-skins-online/nanman.jpg",
+      "sha256": "690928e23c36a454ce19ca7d68b7adece1b30165b2ada3f65da8e9221a3c6f9f",
+      "size": 7666
+    },
+    {
+      "path": "assets/decade/card-skins-online/nisiwohuo.jpg",
+      "sha256": "f57c4baf4046f90b8c4ed86f8b49193918550ad123b48d1c905a3c339a69bf72",
+      "size": 7329
+    },
+    {
+      "path": "assets/decade/card-skins-online/pilitoushiche.jpg",
+      "sha256": "adb44ee9a12953c664093282babfc9e9c62b3036496caa1ee284db82cfe87eb9",
+      "size": 6936
+    },
+    {
+      "path": "assets/decade/card-skins-online/pyzhuren_club.jpg",
+      "sha256": "6e2a3e60d6c3fbfadc7a2ba44de9bc700cfeaba898d1ea13ac5a289b674fb0ef",
+      "size": 7791
+    },
+    {
+      "path": "assets/decade/card-skins-online/pyzhuren_diamond.jpg",
+      "sha256": "4c6461e3dae07414118e1edc388a1cf1e3f1c5d4b4bd32e58edf8ecdd8c36c75",
+      "size": 6397
+    },
+    {
+      "path": "assets/decade/card-skins-online/pyzhuren_heart.jpg",
+      "sha256": "270fef4f6733142e8546a3c9dba386196ace1cd81d8e0710aaab585c21d11557",
+      "size": 6542
+    },
+    {
+      "path": "assets/decade/card-skins-online/pyzhuren_shandian.jpg",
+      "sha256": "6758af7bf99baa68d1ebb5434eca50acc9dbbdb8f319b128e6cdefc7ffe4ceac",
+      "size": 6676
+    },
+    {
+      "path": "assets/decade/card-skins-online/pyzhuren_spade.jpg",
+      "sha256": "20741226357e3add63a41bc7613abef4e624ea37e602b65bea95b4d874d0984b",
+      "size": 6539
+    },
+    {
+      "path": "assets/decade/card-skins-online/qibaodao.jpg",
+      "sha256": "7c14ee1a9b53251a428bf4f99add3c15995f837fe9da4d2e0a385c659535df00",
+      "size": 6880
+    },
+    {
+      "path": "assets/decade/card-skins-online/qilin.jpg",
+      "sha256": "4eddea3865e915c06f4cde3de989933776da642565e7c1702703bcbd3a21681d",
+      "size": 6390
+    },
+    {
+      "path": "assets/decade/card-skins-online/qinggang.jpg",
+      "sha256": "081f1d86bb30f17f950501403bf0ee256f57505a13f513762dd2c2ee7dce6dd3",
+      "size": 6263
+    },
+    {
+      "path": "assets/decade/card-skins-online/qinglong.jpg",
+      "sha256": "17c3a0222e7fcb75f76a3358ca281f392f49d1ddb36b3c7bce1030979b98d225",
+      "size": 6725
+    },
+    {
+      "path": "assets/decade/card-skins-online/qq.jpg",
+      "sha256": "c2679ffbb4132f0fc8d4544fd0466660cff8c64d24dabb9a02a839e2e74ae620",
+      "size": 7044
+    },
+    {
+      "path": "assets/decade/card-skins-online/renwang.jpg",
+      "sha256": "c944777761c52aec1132aea700f3d83361ee779878d9bdbc5792a9bad4dc2249",
+      "size": 7536
+    },
+    {
+      "path": "assets/decade/card-skins-online/rewrite_bagua.jpg",
+      "sha256": "1277ab6733bae9749bd68a6245526df1e707a28c3a76e438fa4a3adf78b1c03a",
+      "size": 9394
+    },
+    {
+      "path": "assets/decade/card-skins-online/rewrite_baiyin.jpg",
+      "sha256": "a064b344fe56441ee94c74e19fa56940043df56e15095d912ebff27cf972bfe2",
+      "size": 10202
+    },
+    {
+      "path": "assets/decade/card-skins-online/rewrite_renwang.jpg",
+      "sha256": "781de114619be167fd6f647aead33bcfaf0e2984fdc25a352a3fc57fabe30d74",
+      "size": 9355
+    },
+    {
+      "path": "assets/decade/card-skins-online/rewrite_tengjia.jpg",
+      "sha256": "95b1f37349c1c4ccfc343f3e6cc4810003eca75eefc0304204b713b9802750c0",
+      "size": 9588
+    },
+    {
+      "path": "assets/decade/card-skins-online/rewrite_zhuge.jpg",
+      "sha256": "2d599182ab8bd0f06f2c7463561e4504727ee8e08b3eebc57c56c6ae84be9b8f",
+      "size": 8653
+    },
+    {
+      "path": "assets/decade/card-skins-online/sha_fire.jpg",
+      "sha256": "37c4146d65b49ed7cbfccb561ae2c4b2cbb89ccc1591b37e740544463f91a6c7",
+      "size": 10919
+    },
+    {
+      "path": "assets/decade/card-skins-online/sha_ice.jpg",
+      "sha256": "77d7e09d53f859138270b8551479a32e6618e2fb53c9b30519f29a9cf0bc6e4d",
+      "size": 10060
+    },
+    {
+      "path": "assets/decade/card-skins-online/sha_thunder.jpg",
+      "sha256": "bddb613cb137997eb2d5d226a0403a8fbacea7abe4cd73d58c05c92c20eca1ca",
+      "size": 9544
+    },
+    {
+      "path": "assets/decade/card-skins-online/sha.jpg",
+      "sha256": "587970d24fc59427b7fd5ebb25526e380aed3405f013285a4f09c76e3d4bb2c6",
+      "size": 9251
+    },
+    {
+      "path": "assets/decade/card-skins-online/shan.jpg",
+      "sha256": "b1b8731d0f9aaa6c238a9579550334276baafc6b59bcea9ce21d64b88db19388",
+      "size": 7984
+    },
+    {
+      "path": "assets/decade/card-skins-online/shandian.jpg",
+      "sha256": "806bba7668c61bc4eb7c39160da253dc638c443d376778763a01a7f306e6369f",
+      "size": 5416
+    },
+    {
+      "path": "assets/decade/card-skins-online/shufazijinguan.jpg",
+      "sha256": "c2679ffbb4132f0fc8d4544fd0466660cff8c64d24dabb9a02a839e2e74ae620",
+      "size": 7044
+    },
+    {
+      "path": "assets/decade/card-skins-online/shuiyanqijun.jpg",
+      "sha256": "82d2850ecd6b2f0708c6019a5a1fd1950c434bfbdc7e9c8e75c8a0ffe6ade6eb",
+      "size": 8200
+    },
+    {
+      "path": "assets/decade/card-skins-online/shunshou.jpg",
+      "sha256": "d1030b76191db0b9e922fc465f23ea335e7f67968a79f28f5c3d729e054a86cb",
+      "size": 8166
+    },
+    {
+      "path": "assets/decade/card-skins-online/taijifuchen.jpg",
+      "sha256": "9df6c900111e13fc04feae27ce7191cedaa9ca9d0b247bc6fea9569577edf268",
+      "size": 8958
+    },
+    {
+      "path": "assets/decade/card-skins-online/taipingyaoshu.jpg",
+      "sha256": "3b3ab7ac77a0e781462cb9c9c3d67ef27d4f88ae87706181a863a21807170bf4",
+      "size": 6803
+    },
+    {
+      "path": "assets/decade/card-skins-online/tao.jpg",
+      "sha256": "e806e8eae12f8969d1ff12bd4c358ef57defdaa89f07981887a421a86c9cce39",
+      "size": 8257
+    },
+    {
+      "path": "assets/decade/card-skins-online/taoyuan.jpg",
+      "sha256": "8acd4e8c2b84de1b645685e0b496377b0bb77b9e7343a6fcd00341f474fd1a2c",
+      "size": 8690
+    },
+    {
+      "path": "assets/decade/card-skins-online/tengjia.jpg",
+      "sha256": "5057713fb71e505f638a0a09ce7068c4501faa7db007033d0e59d92a6d5f507d",
+      "size": 6779
+    },
+    {
+      "path": "assets/decade/card-skins-online/tiesuo.jpg",
+      "sha256": "631abdd47cabdd634b629f7fca7840b18d40c028ae2c3a213f9c4cbc9655c536",
+      "size": 10131
+    },
+    {
+      "path": "assets/decade/card-skins-online/wanjian.jpg",
+      "sha256": "bb8116d2d4416f67383550384d78fd78f6c8d0bfe95bdc8956c2e7087e6fb520",
+      "size": 8250
+    },
+    {
+      "path": "assets/decade/card-skins-online/wugu.jpg",
+      "sha256": "c585121ca3d9e56dd954b7aea29edda2d5beec2c59c21473065a718e0138da20",
+      "size": 7428
+    },
+    {
+      "path": "assets/decade/card-skins-online/wuliu.jpg",
+      "sha256": "651431db9ccd5607e9079f85a6977f61bebf3d2e189045e2078125d53ad1b696",
+      "size": 6522
+    },
+    {
+      "path": "assets/decade/card-skins-online/wuxie.jpg",
+      "sha256": "fb66867581f9cd35867cf0541d56ce429263bec624d0975f3a277a639d06fbe4",
+      "size": 8168
+    },
+    {
+      "path": "assets/decade/card-skins-online/wuzhong.jpg",
+      "sha256": "f7ea236fa76caa8d6cf486b66d4e4d60a14ca66e5f865339abe433485310345a",
+      "size": 7742
+    },
+    {
+      "path": "assets/decade/card-skins-online/yajiaoqiang.jpg",
+      "sha256": "b5aad09df7d81ee3510b3dd8dd0cd6cb2b9320ad4fad64af6ae610acba8c71ef",
+      "size": 6124
+    },
+    {
+      "path": "assets/decade/card-skins-online/ying.jpg",
+      "sha256": "42783d66f63b9710bfb580fc4865a881cea1f05a0ae624ff572df56777453a91",
+      "size": 8674
+    },
+    {
+      "path": "assets/decade/card-skins-online/yiyi.jpg",
+      "sha256": "3b5b61770e9b279eb3430a16cbcca7a07f4ac3d0f56496b443638b8c151f0f3d",
+      "size": 7810
+    },
+    {
+      "path": "assets/decade/card-skins-online/yuanjiao.jpg",
+      "sha256": "10779c51971af03540b9c8da71df29f3c69b069992bda837a16ebad7a8a60a96",
+      "size": 7815
+    },
+    {
+      "path": "assets/decade/card-skins-online/yuxi.jpg",
+      "sha256": "0e48ef6e20dd6cfa8b70b32169164b9c8bce44cadc4ca3d57b50184993e0ccf2",
+      "size": 8253
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhangba.jpg",
+      "sha256": "66dc873ae181440b594e8c59fcebae29170316dca399240a22e09a4bbd827714",
+      "size": 6634
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhengsu_bianzhen.jpg",
+      "sha256": "a7ee630dd50f9ec7c9cc650bc56587ff981fa9c1b67621c5836aaa891b9d513f",
+      "size": 19298
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhengsu_leijin.jpg",
+      "sha256": "093a5386974492bbcbab42260824b294fb2a512b0bb20eb8255372f331fcdf76",
+      "size": 19520
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhengsu_mingzhi.jpg",
+      "sha256": "42ffb5fe321e14f96b8489ed20187cedf9f6d63cc2d2678a927dd1568877fe1d",
+      "size": 19352
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhibi.jpg",
+      "sha256": "5eb0544afd69d173c00aa0613e6581d231e2e6865e5a181782b6eb5abd1c1c8d",
+      "size": 7876
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhuahuang.jpg",
+      "sha256": "e877fcbc160abb3a71a91242f76d10d110abebbfb936e0b8e8daa865ad2fc460",
+      "size": 7627
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhuge.jpg",
+      "sha256": "595d2c7e32fcb23a2820377d0a82fe58330402a06987adb634b2e8d9c9d2bf8b",
+      "size": 7013
+    },
+    {
+      "path": "assets/decade/card-skins-online/zhuque.jpg",
+      "sha256": "7844cb6c765fb1e73ffdd0d5b982dce5750da853d943f23af8e1179815e6b9a9",
+      "size": 6791
+    },
+    {
+      "path": "assets/decade/card-skins-online/zixin.jpg",
+      "sha256": "8a123638d9b5a381cb9ef888760c8bd7d34be23a0281bc557ad58bfddcd1e210",
+      "size": 7914
+    },
+    {
+      "path": "assets/decade/chain/tiesuo.png",
+      "sha256": "b05bef4fd5d513a6c03913d116cc30eb162862c9882b33f37735c18d27abba5e",
+      "size": 71255
+    },
+    {
+      "path": "assets/decade/dead/dead_commoner.png",
+      "sha256": "3dccd83308dd2b598364eee5353386986deaf703f4f2948bc4b3033d7c3595fa",
+      "size": 25733
+    },
+    {
+      "path": "assets/decade/dead/dead_dizhu.png",
+      "sha256": "6ddd258779f1155155e81880785f6efa87ee4810899d0915d05c5a9122a6fe8a",
+      "size": 10623
+    },
+    {
+      "path": "assets/decade/dead/dead_enemy.png",
+      "sha256": "246a306a16f521ff156f5ed5e1faf25a7b17b313fd1e6d22a00a00f0015926e8",
+      "size": 18612
+    },
+    {
+      "path": "assets/decade/dead/dead_fan.png",
+      "sha256": "08e67612dc51d61263b9077a721bbad59e68a24547dfab78d27837605490dd80",
+      "size": 11272
+    },
+    {
+      "path": "assets/decade/dead/dead_friend.png",
+      "sha256": "5b94ba5076896211fc72b46b821367a4d11f834ecd5191adef6d2ced6ac011a6",
+      "size": 18719
+    },
+    {
+      "path": "assets/decade/dead/dead_nei.png",
+      "sha256": "8c856de4a2f16e0c17b618b86f647f858fefc343b0a7b86aff33c461894a0a3e",
+      "size": 26404
+    },
+    {
+      "path": "assets/decade/dead/dead_nongmin.png",
+      "sha256": "d7f461e9df45e9b46366fd1aa7c8a2b930b596cce6134b21114c5a45bd7667a8",
+      "size": 41673
+    },
+    {
+      "path": "assets/decade/dead/dead_zhong.png",
+      "sha256": "c0998e586afb05c01ad9aebbf7e4ca869ea4cf32b71bb4f187eb067e260faae4",
+      "size": 11062
+    },
+    {
+      "path": "assets/decade/dead/dead_zhu.png",
+      "sha256": "eef7f77dba41284b71ad4dee41179b388b9c7e4a798267d94e9757f0c9388d8f",
+      "size": 10921
+    },
+    {
+      "path": "assets/decade/fonts/FZLBJW.woff2",
+      "sha256": "5d5dbf366fcaf6f4358ea60dafd0b86fdd7592a8256d299cf1d8db2a92abb725",
+      "size": 1633144
+    },
+    {
+      "path": "assets/decade/fonts/HYZLSJ.woff2",
+      "sha256": "e4b915de2efb3ee83cd24fe2b3181630766fb188c8cff4bdddada5351957d44c",
+      "size": 4322928
+    },
+    {
+      "path": "assets/decade/hp-online/blood_empty.png",
+      "sha256": "a75c44dd474334ebc859d23770d640f992e4d8a7495c092a315798e52d13dc77",
+      "size": 1046
+    },
+    {
+      "path": "assets/decade/hp-online/blood_green.png",
+      "sha256": "35648d9bc994dc577683b1c2926e69f8118dbbd9913f60147a25be5e0006cee4",
+      "size": 1197
+    },
+    {
+      "path": "assets/decade/hp-online/blood_red.png",
+      "sha256": "b54be3b970375b52e5732dc7ce26ac2b1018d471ae3c13bf03db05a859d29f6d",
+      "size": 1215
+    },
+    {
+      "path": "assets/decade/hp-online/blood_yellow.png",
+      "sha256": "1c8e52473202555dabbae5430de47d5cc0e3147fb7498c7269e7a74152527a87",
+      "size": 1185
+    },
+    {
+      "path": "assets/decade/identity-card/mougong_enemy.jpg",
+      "sha256": "b7dd3d14c729630ad251548b91a66a2402ed0caab81ce342e578b352e588f50e",
+      "size": 61332
+    },
+    {
+      "path": "assets/decade/identity-card/mougong_fan.jpg",
+      "sha256": "ef61460438773603b96e56fa2237897fdd330d5e8ec980576e88086e79f70568",
+      "size": 61300
+    },
+    {
+      "path": "assets/decade/identity-card/mougong_friend.jpg",
+      "sha256": "dc75a842fb0b34fdafd4ea1a0b61eef59639389bd451323208592c1684ff5317",
+      "size": 61375
+    },
+    {
+      "path": "assets/decade/identity-card/mougong_nei.jpg",
+      "sha256": "fa96193109d602edbf7cb17e72780c9bd3cc743d10645d6ed9c3ac1065b2703c",
+      "size": 60925
+    },
+    {
+      "path": "assets/decade/identity-card/mougong_zhong.jpg",
+      "sha256": "2c82c30757dbe14df8aa835513c201358b92dda0d726de285fce1820130b03bf",
+      "size": 62616
+    },
+    {
+      "path": "assets/decade/identity-card/mougong_zhu.jpg",
+      "sha256": "38967d815b472aaf459a1eef8dae697cc5672ffdc352a95c24fed09f054cf5ac",
+      "size": 60402
+    },
+    {
+      "path": "assets/decade/judge-mark/dczixi_bingliang.png",
+      "sha256": "1f602aeff2ffc56c5c9784ef4e42ee050f74871e914d8e9c4cef32c4d035fe6d",
+      "size": 18857
+    },
+    {
+      "path": "assets/decade/judge-mark/dczixi_lebu.png",
+      "sha256": "1f602aeff2ffc56c5c9784ef4e42ee050f74871e914d8e9c4cef32c4d035fe6d",
+      "size": 18857
+    },
+    {
+      "path": "assets/decade/judge-mark/dczixi_shandian.png",
+      "sha256": "1f602aeff2ffc56c5c9784ef4e42ee050f74871e914d8e9c4cef32c4d035fe6d",
+      "size": 18857
+    },
+    {
+      "path": "assets/decade/LICENSE-decadeUI-GPLv3.txt",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "size": 35147
+    },
+    {
+      "path": "assets/decade/marks/mark_dc.png",
+      "sha256": "e7bb473ecd73e914125a4e40d49a7bca5a53e2f6f52aa57a3e1359918ce324c7",
+      "size": 2120
+    },
+    {
+      "path": "assets/decade/marks/markOL.png",
+      "sha256": "14717f349da1761d7a568a9630de69df455f220148805f4825c677f957175fda",
+      "size": 990
+    },
+    {
+      "path": "assets/decade/marks/markOL1.png",
+      "sha256": "2d17ea6da4aded53e32d1a52011ab6c222d9bcf47e962a521ab6df7018cf33a1",
+      "size": 1029
+    },
+    {
+      "path": "assets/decade/skill-yijiang/falu_club.png",
+      "sha256": "67f27196663381da98b68010551bdcfa74e87ed28a6216713cfded0814f98136",
+      "size": 2306
+    },
+    {
+      "path": "assets/decade/skill-yijiang/falu_diamond.png",
+      "sha256": "5bd244f9a45370f83cce08fa0519c42c181f841cf8f4e7e05e037cf5461b3a40",
+      "size": 2520
+    },
+    {
+      "path": "assets/decade/skill-yijiang/falu_heart.png",
+      "sha256": "f1bb78856f1723f544a6d108f1be7875be5ac9b90d8279cb14311674d3372499",
+      "size": 2967
+    },
+    {
+      "path": "assets/decade/skill-yijiang/falu_spade.png",
+      "sha256": "29bf54120df9c9e1e8f064c232f2ebb68cccbf6bd4080b919f88eaf96cafe8f2",
+      "size": 2687
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_btnn1.png",
+      "sha256": "2ee2e3c86a7c67d735adc2fda563cfcc187b4d106da71f70c1922f63be1082ae",
+      "size": 1661
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_btnn2.png",
+      "sha256": "d47113dbbe514765a1750634625e46290e51583be0846733571e22ada6c3df31",
+      "size": 1104
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_btnn3.png",
+      "sha256": "a062abab53d9e3da596b6b043bdd896d00322c14d534685821ee94b625ca42af",
+      "size": 1532
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_btnn4.png",
+      "sha256": "2b7c20146975d0857f511f62b6e7c93a154a4d1e65f51a08d712663dd534da58",
+      "size": 1845
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_juexingji.png",
+      "sha256": "a0f7cf3d99a1466f9747a1375c9266c03ea7792dfc39f5899dd7c2c1adb864a5",
+      "size": 2730
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_mark_duty.png",
+      "sha256": "4c1bf26ab1331b83897567f779eb3f9db8705bd93dcf8ce0dcba4c979b0ddc9d",
+      "size": 2170
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_mark_yang.png",
+      "sha256": "d0a77a3333333ae9ad75c88e720b82ff29210aaf02fee4c79588572c7fea2a08",
+      "size": 2972
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_mark_ying.png",
+      "sha256": "413427eeafd4b8ea6f8a43bcfdc8c61b8db951f901560aaff28f700b5be20893",
+      "size": 3214
+    },
+    {
+      "path": "assets/decade/skill-yijiang/new_xiandingji.png",
+      "sha256": "24453f2562c7d2240d1e6e8c5c1b42d43e92dc480b835ec2758882e4f12c8eb3",
+      "size": 2832
+    },
+    {
+      "path": "assets/decade/skill-yijiang/starcanxi_jin.png",
+      "sha256": "2ad2a66a6e56e8ea3f5bd3ea7fbf02eedaf1f4edd039a652da9bca60b0cc4f41",
+      "size": 2630
+    },
+    {
+      "path": "assets/decade/skill-yijiang/starcanxi_qun.png",
+      "sha256": "c1c6da126dfd9959909d23cc621393802689ba774a1ff56ea90b960074ec4f43",
+      "size": 2827
+    },
+    {
+      "path": "assets/decade/skill-yijiang/starcanxi_shen.png",
+      "sha256": "c45a9b889bc371d0d06d663fffcac20dc0c26772438094a3cead210818871950",
+      "size": 2688
+    },
+    {
+      "path": "assets/decade/skill-yijiang/starcanxi_shu.png",
+      "sha256": "f2e7a9e2138847bf6550b532d7c830caf1544ca2c6b3a847c641ea79a4bdf52e",
+      "size": 2717
+    },
+    {
+      "path": "assets/decade/skill-yijiang/starcanxi_wei.png",
+      "sha256": "6a3da37d71347f0dbda09a487529b6cd9fcc394a58626c7ee21256f125ac9909",
+      "size": 2541
+    },
+    {
+      "path": "assets/decade/skill-yijiang/starcanxi_wu.png",
+      "sha256": "02b1028ff40fb9bf14b3138876e78006e6f4d7f877d25603db45d73ad79675b6",
+      "size": 2869
+    },
+    {
+      "path": "assets/decade/styles/border_camp.png",
+      "sha256": "543402b6e7f0feaf174bbaa5c59bf3300ac6a9eed64dacd0116a9e1838dbad38",
+      "size": 10186
+    },
+    {
+      "path": "assets/decade/styles/border_camp1.png",
+      "sha256": "20a99c22432979d36525e3300a7be9bbedb65fcfc7452abba12bf2fac5086ec9",
+      "size": 6611
+    },
+    {
+      "path": "assets/decade/styles/border_camp2.png",
+      "sha256": "f32909be89aceedda5b12d6d833b335aa4d649724ed99e156d85028b71295846",
+      "size": 7658
+    },
+    {
+      "path": "assets/decade/styles/border_camp3.png",
+      "sha256": "51ef9ccb55a37e03eb5942c9e4f1d6f20b2ff1c3f30e037743d5a92926c9f6c5",
+      "size": 10067
+    },
+    {
+      "path": "assets/decade/styles/border_camp4.png",
+      "sha256": "676e502b9ebb2f87631ffdff13b34d898bf18016609ed44870f36096be81be3f",
+      "size": 9162
+    },
+    {
+      "path": "assets/decade/styles/border_camp5.png",
+      "sha256": "543402b6e7f0feaf174bbaa5c59bf3300ac6a9eed64dacd0116a9e1838dbad38",
+      "size": 10186
+    },
+    {
+      "path": "assets/decade/styles/border_campOL2.png",
+      "sha256": "01716d25e43cff4870fece2910ce24162dbacf2bdb2aa47cdd3f9a57f2526dd8",
+      "size": 11706
+    },
+    {
+      "path": "assets/decade/styles/border_campOL3.png",
+      "sha256": "8d7077411502da61d260d1d782954c227f8fca43e2f37da9efa8142b1fa600d3",
+      "size": 13638
+    },
+    {
+      "path": "assets/decade/styles/border_campOL4.png",
+      "sha256": "5226411309acde3ce411aff051f98d8260a4005872769eb92ea84a6150a25f3b",
+      "size": 17221
+    },
+    {
+      "path": "assets/decade/styles/border_campOL5.png",
+      "sha256": "e694f050c13a4dc0bf596e4741186bbeac08e4e319e65ac6378666b26f12fdb0",
+      "size": 22838
+    },
+    {
+      "path": "assets/decade/styles/border_hp.png",
+      "sha256": "c2ed8c1a6753ea232a65cc60efaccfdcc0ef122fb463588fe70a356657a4876c",
+      "size": 5929
+    },
+    {
+      "path": "assets/decade/styles/border_hp1.png",
+      "sha256": "473ccd283ccb5cc3f4e3f4de167db62d59a1f48186a596d19bd09f3914a4c324",
+      "size": 3819
+    },
+    {
+      "path": "assets/decade/styles/border_hp2.png",
+      "sha256": "a673795cf1a5a36a794b8bc616088e3f39592ebaa49fa7025cde82e746693df4",
+      "size": 4795
+    },
+    {
+      "path": "assets/decade/styles/border_hp3.png",
+      "sha256": "e44caa36b8b28acadf9b0eec4d9806595f1be654dc97d469a4e6d71471942cb5",
+      "size": 4758
+    },
+    {
+      "path": "assets/decade/styles/border_hp4.png",
+      "sha256": "6db5773d4525c240558df82bb01fae34add7fc1e880d14b6b5ab74e0b7c12710",
+      "size": 5098
+    },
+    {
+      "path": "assets/decade/styles/button_disable.png",
+      "sha256": "aebb59d95d8bfc85284d29923a72c1246bd97c6b18ce7a5e9349d13e555daf3f",
+      "size": 5233
+    },
+    {
+      "path": "assets/decade/styles/button_normal.png",
+      "sha256": "44dc95e3ba9fd568361d105259feaaee9045a25ad35240708f4398d4192a6cee",
+      "size": 5124
+    },
+    {
+      "path": "assets/decade/styles/button.png",
+      "sha256": "f91f4ac79168ecd81803fe23fb786d74bec6810b7638e0b4d26e29a2caac9478",
+      "size": 9131
+    },
+    {
+      "path": "assets/decade/styles/card_count.png",
+      "sha256": "a57a18d9a9f14c833f85f85ae29430b919f8049798b740b64579eec6275ee4c8",
+      "size": 2671
+    },
+    {
+      "path": "assets/decade/styles/card_count15.png",
+      "sha256": "1aa4c96b49438088619b343d6624ce87683cbae8701cfe2a5f414e56b49afc74",
+      "size": 2681
+    },
+    {
+      "path": "assets/decade/styles/card_count3.png",
+      "sha256": "5bbe98ae26b5f70ed64cc04aac764df60ab3bc4122b7025ad6f35c02a2af4ae5",
+      "size": 1300
+    },
+    {
+      "path": "assets/decade/styles/card_count5.png",
+      "sha256": "8065b0c0f30317af6833111876d0add72e4438872c12061e118a27f97249951e",
+      "size": 2256
+    },
+    {
+      "path": "assets/decade/styles/card_count7.png",
+      "sha256": "869a8613b770cc1194ed685a3a5b50a6f70f048d19387dfd80639bdec238d6d8",
+      "size": 3508
+    },
+    {
+      "path": "assets/decade/styles/card_countbj.png",
+      "sha256": "ef80d78583d2f12aefdfd02ef640d010734e26c3b7e8539f4a9fa43a9fb4b374",
+      "size": 1334
+    },
+    {
+      "path": "assets/decade/styles/card_countX.png",
+      "sha256": "32da850aabf8fcbe8cfae5378375651ef41020445d35953a846c815701094905",
+      "size": 1965
+    },
+    {
+      "path": "assets/decade/styles/card_num_bg_new.png",
+      "sha256": "2fb8daa136a3a3e54618407940c1ada6e217498175b558373adc8a42b64ac779",
+      "size": 2802
+    },
+    {
+      "path": "assets/decade/styles/dialog.png",
+      "sha256": "c0e659a06b0d48ef748bcac14472bf078113e6bca17a51c6f3c1f9e3cb3e7d34",
+      "size": 30383
+    },
+    {
+      "path": "assets/decade/styles/equip1.png",
+      "sha256": "2d7cb401947a57f0d468bf731102e83b64550187b7b3c2e5d302dcfb51242156",
+      "size": 2964
+    },
+    {
+      "path": "assets/decade/styles/equip2.png",
+      "sha256": "75c457e7b58a36e9c880f360af040271091b240263ed106483673fb8d2e81cfc",
+      "size": 3215
+    },
+    {
+      "path": "assets/decade/styles/equip3.png",
+      "sha256": "807f913415bbb1728ed79450e02401ffb798dc67d8f9b8c1f6f354179248aeff",
+      "size": 3291
+    },
+    {
+      "path": "assets/decade/styles/equip4.png",
+      "sha256": "a45c3cde91754c2bca074f62f9045f52ad11609986b08b13b613d28b51be556a",
+      "size": 3237
+    },
+    {
+      "path": "assets/decade/styles/equip5.png",
+      "sha256": "b9c8a6d855159982bb59453985f04f6f29c8fdaa7c222867e2d24bf67f654bb8",
+      "size": 2829
+    },
+    {
+      "path": "assets/decade/styles/equipHand.png",
+      "sha256": "ef80f540168a0a5f60ddde8c41cdd7871d336f14b5ee5a2ca3adb83c8e71724b",
+      "size": 26098
+    },
+    {
+      "path": "assets/decade/styles/identity_boss.png",
+      "sha256": "3b37c826c12ddec63a24d3af59f52978c679b0b0a47174276b8d25e754b0eaf7",
+      "size": 2197
+    },
+    {
+      "path": "assets/decade/styles/identity_cai_blue.png",
+      "sha256": "892e56496580810dda9bec674c6ee08e3f84b23cfe460439725fcd4fce2da55d",
+      "size": 2146
+    },
+    {
+      "path": "assets/decade/styles/identity_cai.png",
+      "sha256": "bac7198ef749a7d70fec4b14b950a712d3842cf3fa746c495b1fe73b31d93d3a",
+      "size": 3976
+    },
+    {
+      "path": "assets/decade/styles/identity_commoner.png",
+      "sha256": "2c3f14ae1ac44c908b4bfcd1dc6a03826a2ecc1ca24d240148bca141eb47ff83",
+      "size": 5298
+    },
+    {
+      "path": "assets/decade/styles/identity_dajiang.png",
+      "sha256": "98871a916d63e46495648921e649e45ee8576897d369e55a01fb07e50f42b033",
+      "size": 4185
+    },
+    {
+      "path": "assets/decade/styles/identity_dizhu.png",
+      "sha256": "b0dc9b8e0a105a69577220b9c9cc0c4cca3a4eced6d218c7431b00c0da9c4d26",
+      "size": 2181
+    },
+    {
+      "path": "assets/decade/styles/identity_enemy.png",
+      "sha256": "6837c5f4e53f7a1bf0da1157b142d7c3c7484db171156b3c00b8702808736573",
+      "size": 2218
+    },
+    {
+      "path": "assets/decade/styles/identity_fan.png",
+      "sha256": "36281dc01a3e164a8c3c415a75828a4ede3d10acf4bf2cb97946882ea431b459",
+      "size": 2228
+    },
+    {
+      "path": "assets/decade/styles/identity_friend.png",
+      "sha256": "038d73cc3221ce2b64f0b051d9af6fca9d47158b5020d87bfcfe5f568a59f3b4",
+      "size": 2235
+    },
+    {
+      "path": "assets/decade/styles/identity_guessing.png",
+      "sha256": "3eb10792d1f0c7e07e7248273540f1952d9a5a2996f4b5df70ab026cd9f05517",
+      "size": 95
+    },
+    {
+      "path": "assets/decade/styles/identity_houshou.png",
+      "sha256": "2974aa398ecd0269addf7be97e3ddf5604dc9e8ed3777f03bc9ce0df698333a1",
+      "size": 4732
+    },
+    {
+      "path": "assets/decade/styles/identity_junshi.png",
+      "sha256": "eab681eba62e163be7a08d2c64d5a8b692bab15528715b44a195ce232681fe92",
+      "size": 4136
+    },
+    {
+      "path": "assets/decade/styles/identity_mengjun.png",
+      "sha256": "60585b7bf66b972f6d6f3601f9404c42dec4b49ae30c65b5a455fc1328e67acb",
+      "size": 2141
+    },
+    {
+      "path": "assets/decade/styles/identity_mingzhong.png",
+      "sha256": "bb80075247c0e225f133a3a60ee4ef3d1c07b13f25d7721f33228fbe3513e734",
+      "size": 2188
+    },
+    {
+      "path": "assets/decade/styles/identity_nei.png",
+      "sha256": "1dda62f1d529821442fa1ea44710f3c3d75e9b74f090e53cd98d9bd35a8d5c0c",
+      "size": 2277
+    },
+    {
+      "path": "assets/decade/styles/identity_nongmin.png",
+      "sha256": "56a931f3a69a33e609e2eb52900345fe4308b6e0bbf199954f5ef2f70d853cca",
+      "size": 2214
+    },
+    {
+      "path": "assets/decade/styles/identity_qianfeng_blue.png",
+      "sha256": "b96b98656c7b14304411aba3e68b594cc35e7da1b88041cf3c02f1f513356160",
+      "size": 2188
+    },
+    {
+      "path": "assets/decade/styles/identity_qianfeng.png",
+      "sha256": "e57a71c9ed9bf34391f539a85a9190b92360c128adebb92b992bd781082c073e",
+      "size": 2211
+    },
+    {
+      "path": "assets/decade/styles/identity_suicong.png",
+      "sha256": "77a03c3992afb958cebed4f5abb99450dda4df97d6c7f60f64945f59138ee55b",
+      "size": 2242
+    },
+    {
+      "path": "assets/decade/styles/identity_xianshou.png",
+      "sha256": "57876365b9953e7adb685cb7136fba4505151adb4c6be7851dcdc1debb7d7561",
+      "size": 4969
+    },
+    {
+      "path": "assets/decade/styles/identity_xizuo_blue.png",
+      "sha256": "248b4744474f397dd284044372736a897d48b2d123ee8e635e12efa24df0b117",
+      "size": 2188
+    },
+    {
+      "path": "assets/decade/styles/identity_xizuo.png",
+      "sha256": "e9998f7de1efdfdab11a24a76de9146adc3187f5e8639d603cf40a67038f5d2c",
+      "size": 2206
+    },
+    {
+      "path": "assets/decade/styles/identity_ye_blue.png",
+      "sha256": "a4eb1a578b91dc8aebbb16312fc461290c6bb7413e89880c9e2003121578a265",
+      "size": 2188
+    },
+    {
+      "path": "assets/decade/styles/identity_ye.png",
+      "sha256": "8f137cd9ce664092c6650225c935d9109e25e1f8d5805eef2426caf85190ce50",
+      "size": 2209
+    },
+    {
+      "path": "assets/decade/styles/identity_zeishou.png",
+      "sha256": "1a444aba32b1f84db38efe6811ea0ac6c0a88cbbc8b180bd4ddc10f8053665fb",
+      "size": 2187
+    },
+    {
+      "path": "assets/decade/styles/identity_zhong_blue.png",
+      "sha256": "43b0a122336ad7c72574f3b85542bd559c92834b6ef5678b5e6762cfd3e82d94",
+      "size": 2192
+    },
+    {
+      "path": "assets/decade/styles/identity_zhong.png",
+      "sha256": "2938dbc18ccd8e89fcd94ed85615b514c87d38577c2b3e84d9c2c6a25260ef69",
+      "size": 2245
+    },
+    {
+      "path": "assets/decade/styles/identity_zhu_blue.png",
+      "sha256": "217ee3f97fbb3af9a22acb48ac2a358adb563b9bdf90750e0995dec4fd0fa637",
+      "size": 2197
+    },
+    {
+      "path": "assets/decade/styles/identity_zhu.png",
+      "sha256": "252b8edf82331b807284b4f3b0111f219205f3287580f9eaf81b3513a86e8e65",
+      "size": 2266
+    },
+    {
+      "path": "assets/decade/styles/identity_zhushuai_blue.png",
+      "sha256": "789862f3ffd2b2568583b95d47b52638366f2a457935a943c7133c4b3fde705b",
+      "size": 2209
+    },
+    {
+      "path": "assets/decade/styles/identity_zhushuai.png",
+      "sha256": "bd4beba9c7f56e91d6b9d74e799f96908b44fb525ec6488385e7c1358facb1cc",
+      "size": 2227
+    },
+    {
+      "path": "assets/decade/styles/name_daqin.png",
+      "sha256": "86011043700e074c4347016922945426f180fc8972e0be2498cad8ac7dbe6eee",
+      "size": 2337
+    },
+    {
+      "path": "assets/decade/styles/name_jin.png",
+      "sha256": "74fc9ba64425bb21355f96f2243eef73f101e507533d9534fc8b71a693129a9e",
+      "size": 8434
+    },
+    {
+      "path": "assets/decade/styles/name_key.png",
+      "sha256": "bde941d1a8d79b7ded3c9ebd1b984cef1c2e64828d8f6128cf825c6702011b52",
+      "size": 3783
+    },
+    {
+      "path": "assets/decade/styles/name_qun.png",
+      "sha256": "0596b09d7148a188d9bc0f470dcc7e7adb7c61f86bd996987be1084525720846",
+      "size": 5399
+    },
+    {
+      "path": "assets/decade/styles/name_shen.png",
+      "sha256": "4db1679d3a49c07fced5d0c3fff1a8d293909be6d15653c32561f007292cc40c",
+      "size": 4607
+    },
+    {
+      "path": "assets/decade/styles/name_shen2.png",
+      "sha256": "21f346148567c1f998c1b7dde1c8c7f59ba8c650da64de7f142079c328efa65a",
+      "size": 6656
+    },
+    {
+      "path": "assets/decade/styles/name_shu.png",
+      "sha256": "19487d3936b332cf95c4d44c4059b90b0c8aa98c989f7c8c97d1f985de8233ee",
+      "size": 4873
+    },
+    {
+      "path": "assets/decade/styles/name_unknown.png",
+      "sha256": "1796a0d67a6f5805cf76691237ef9c573adfb1ec58e34cbc74d6039c45fc1cf5",
+      "size": 1731
+    },
+    {
+      "path": "assets/decade/styles/name_wei.png",
+      "sha256": "76c78644cfcbde5a461de49b2f8703b860ac06fa4a0b616a28c89a47b292cfb4",
+      "size": 5450
+    },
+    {
+      "path": "assets/decade/styles/name_western.png",
+      "sha256": "08ecae57f81752f413bfc40cca4b69ca1906003f74e0cf0f0c69d14887c8a245",
+      "size": 2535
+    },
+    {
+      "path": "assets/decade/styles/name_wu.png",
+      "sha256": "dfd2929554948ecf710db04ef4796e800ef39d3b01031c0fc3f71732360753cd",
+      "size": 4070
+    },
+    {
+      "path": "assets/decade/styles/name_ye.png",
+      "sha256": "6baccb1295d47f215a17055752a9f3f054ea15b1dcffff3194b9638d0004a205",
+      "size": 4885
+    },
+    {
+      "path": "assets/decade/styles/shield_baby.png",
+      "sha256": "4a85e2cf7bad4116ba6defc5317398c86c1c2d35bdb5436e6e2c387c20eaa44f",
+      "size": 2178
+    },
+    {
+      "path": "assets/decade/styles/shield_baby1.png",
+      "sha256": "705d299d1814c85fc8c5e0acf55a438e2854cd798b8b226849e337a267c73ea3",
+      "size": 1770
+    },
+    {
+      "path": "assets/decade/styles/shield_baby2.png",
+      "sha256": "98f30da8ca89627e832bd3052150d29ac8f840086d76e1c45bf97e6c4ed55ba8",
+      "size": 1631
+    },
+    {
+      "path": "assets/decade/styles/shield_baby3.png",
+      "sha256": "2827a5c8ba7c3cf482d12322f47c0d2d5b3c1c43672fbe13664c347abbeb7d4f",
+      "size": 1683
+    },
+    {
+      "path": "assets/decade/styles/shield_baby4.png",
+      "sha256": "212256bc025ae9b60056c7497bdc7e5e7241fceedf5e4207b1ea5b040df3a6be",
+      "size": 1648
+    },
+    {
+      "path": "assets/decade/styles/shield_decade.png",
+      "sha256": "dbede7ddd40d1b1bac1e241fa65afdb2f7300594f43a3114deaf874555b829bd",
+      "size": 2340
+    },
+    {
+      "path": "assets/decade/styles/shield.png",
+      "sha256": "99d663d72c1831d49d09464446c11b77991aa32f41828f142dce1142c5e97553",
+      "size": 5336
+    },
+    {
+      "path": "assets/decade/styles/shieldOL.png",
+      "sha256": "23f9fb81e83ba1b4a4f7bd19cac129a2649be5d9fe41ee781392188e6954207e",
+      "size": 27880
+    },
+    {
+      "path": "assets/decade/tips/discardtip.png",
+      "sha256": "6cb7cb45df1c898e73a289ba6a3163462fa357f23bb4c09bfe6863e996650e8b",
+      "size": 15447
+    },
+    {
+      "path": "assets/decade/tips/phasetip.png",
+      "sha256": "1a806e5a29338de895c0322bb8f3b3d3f2d68e8a64da20c5a86b44689553235f",
+      "size": 15989
+    },
+    {
+      "path": "assets/decade/tips/skilltip.png",
+      "sha256": "e35412b97164ebe07d01e4c703025220e12ce090080838890e09da8fbc9f04f5",
+      "size": 15669
+    },
+    {
+      "path": "assets/decade/tips/thinktip.png",
+      "sha256": "ffc142f9ad9e73752b2b5a5102205ec7b3d9826ef1a337953321ea6fa0dc851d",
+      "size": 11986
+    },
+    {
+      "path": "assets/decade/tips/tip.png",
+      "sha256": "daa54eca2b77842cbd508fe19bd1e2714b72e0430ed6eab19e900c4e76f760d7",
+      "size": 9138
+    },
+    {
+      "path": "assets/decade/tips/tipjiu.png",
+      "sha256": "e8dc3e25b8af8f04e2c4596dee1a7f4e873291ef6dc79c111ab7d62d14bd98be",
+      "size": 18971
+    },
+    {
+      "path": "assets/decade/tips/tipplay.png",
+      "sha256": "b64808ee52a0d7bfedabf9fed92219c816cd7ca127856b04938ff20a4f8eb916",
+      "size": 21212
+    },
+    {
+      "path": "assets/decade/tips/tipQP.png",
+      "sha256": "2c69763b07c4bcb5f7adb25b81cda85f83fc47f3641b73bde839fdda0a064669",
+      "size": 9490
+    },
+    {
+      "path": "assets/decade/tips/tipsha.png",
+      "sha256": "af5846f377c5ff3bfe3c266a60595084892f36f66a8ba375c170116f3bb5a9a3",
+      "size": 8558
+    },
+    {
+      "path": "assets/decade/tips/tipshan.png",
+      "sha256": "138bdb0173b8397d71b6d52e0d484a4b6214d47ad190768056f3c8cc299ec1b8",
+      "size": 7944
+    },
+    {
+      "path": "assets/decade/tips/tiptao.png",
+      "sha256": "27c716920896e40af03dc7a010cc2a99713c7385d24e621c606314552053d122",
+      "size": 18711
+    },
+    {
+      "path": "assets/decade/tips/tipwuxie.png",
+      "sha256": "e3c1b137a0daa5a247d7de9642db02a0d191c1790a02f386adcb9fc2a883a34d",
+      "size": 9440
+    },
+    {
+      "path": "assets/dialog-Kpjh4Vrk.png",
+      "sha256": "c0e659a06b0d48ef748bcac14472bf078113e6bca17a51c6f3c1f9e3cb3e7d34",
+      "size": 30383
+    },
+    {
+      "path": "assets/fonts/shousha.woff2",
+      "sha256": "66d563db4b876494a96b68f6828929a31fa519f44cee0bd6b784be119f01e329",
+      "size": 4819904
+    },
+    {
+      "path": "assets/fonts/xingkai.woff2",
+      "sha256": "fe5d21d3d31dec9753e4eef309fb36012ecf75d797eaf342e9742d4caba8753d",
+      "size": 3001500
+    },
+    {
+      "path": "assets/fx/fx_fire.jpg",
+      "sha256": "6be4dcda93e9b6f46af27935d8c53ccaa95f2ed255f7b9b664787d7778553660",
+      "size": 43377
+    },
+    {
+      "path": "assets/fx/fx_heal.jpg",
+      "sha256": "f6b553b1fd2241d9882e4d2f50f84b3081f7f7a38e26fa0073a76b6896f39d17",
+      "size": 29606
+    },
+    {
+      "path": "assets/fx/fx_losehp.jpg",
+      "sha256": "dc916af319c05e90e3185b36eb85a94b8109421c1043e5ac48cadf4e7070cfe4",
+      "size": 38234
+    },
+    {
+      "path": "assets/fx/fx_slash.jpg",
+      "sha256": "bde3914ec16f38142f6d94d201df78217ff2fbe27774e2c06ba5ca87a283663e",
+      "size": 27228
+    },
+    {
+      "path": "assets/fx/fx_thunder.jpg",
+      "sha256": "2f5f6be890fe32cb8281c925e5037c6bf53ee3fc4f2d9e82651b0c11d771fa8b",
+      "size": 42873
+    },
+    {
+      "path": "assets/fx/hero_frame_bronze.png",
+      "sha256": "ad4cfcb949522fcb2d88042e7896c5efefa394d8977b2039cea09f6f718a26ab",
+      "size": 14110
+    },
+    {
+      "path": "assets/fx/ui_rail_medallion.png",
+      "sha256": "99351acdcf66438486637c0cfeb1ec1f106d9315134e56397b5ff1554d811cc1",
+      "size": 48782
+    },
+    {
+      "path": "assets/fx/ui_turn_banner.png",
+      "sha256": "54aa1e43c7075d256380a55a05ce453cdc59756d88acf7ced68af2ca0897e67f",
+      "size": 267134
+    },
+    {
+      "path": "assets/index-B9HcGYfw.css",
+      "sha256": "bc69f9bba5c8cd253736922bb4f637c263171e88a73f0779829b077b029ce010",
+      "size": 56848
+    },
+    {
+      "path": "assets/index-BJhkPDzW.js",
+      "sha256": "270ea023bda49ee0e88a1dca246f9d95b90c496b42a9d0da3ed9d12bc2e5204d",
+      "size": 543836
+    },
+    {
+      "path": "assets/table_yijiang-C3qxorST.jpg",
+      "sha256": "033edd4b07a389cc73601aa6b99d1f0b2e481fabc94e7f1e843bf67fc04556d6",
+      "size": 796599
+    },
+    {
+      "path": "assets/ui/btn_cancel.svg",
+      "sha256": "271dc0aef9a4b6c917dfc53515c1541606ff5ec3874eb9db65e5cffe59785e3b",
+      "size": 976
+    },
+    {
+      "path": "assets/ui/btn_confirm.svg",
+      "sha256": "48827d1c03dadb337e3bad6c139dac55f573fb6c2701e118a4066cb06a808f31",
+      "size": 968
+    },
+    {
+      "path": "assets/ui/btn_disabled.svg",
+      "sha256": "c290d5c93513a2a0d80b87a25a438e785438c85d2051a83062c2943fdca5f7c3",
+      "size": 587
+    },
+    {
+      "path": "assets/ui/choice_box.svg",
+      "sha256": "c8e77ade130bac98b309429b157d42bcbd9cfd6d8602761e517c4787e50d1760",
+      "size": 597
+    },
+    {
+      "path": "assets/ui/skill_green.svg",
+      "sha256": "7590fe3d5ecb1d37542cdbe417b35dd6b0514bdec989c0927e716e1e8984dd63",
+      "size": 970
+    },
+    {
+      "path": "assets/ui/skill_grey.svg",
+      "sha256": "6f7b05ecf675774c39fb75eb7c847ac558e966fde8ed4347355b729bc66f2533",
+      "size": 614
+    },
+    {
+      "path": "assets/ui/skill_orange.svg",
+      "sha256": "639692cc70c25a664dd12aa969df56bd9d7f0f77e3d43352f6066c7fa2ef5aef",
+      "size": 968
+    },
+    {
+      "path": "assets/ui/skill_red.svg",
+      "sha256": "0adc58c768e11500c2c83732b7e2bfd22789f6a2b4ecffba0d8d24929c789d22",
+      "size": 969
+    },
+    {
+      "path": "assets/ui_rail_medallion-D-KCoSPH.png",
+      "sha256": "99351acdcf66438486637c0cfeb1ec1f106d9315134e56397b5ff1554d811cc1",
+      "size": 48782
+    },
+    {
+      "path": "index.html",
+      "sha256": "d9e0889065b7a524f889516d06505f9d19072f2f308d14bd6edc505b44bc843a",
+      "size": 1078
+    },
+    {
+      "path": "noname.ico",
+      "sha256": "a967d5d31a9290bf9be034a1feb3761222b181b1fe37125a0a2c661a9344ac56",
+      "size": 87923
+    },
+    {
+      "path": "yueji-icon.png",
+      "sha256": "ff282b27f0d11366142809276cd70364a2810dd689e16aaadd3e1063a4f6f1e7",
+      "size": 55869
+    }
+  ]
+}
