@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <script>
+      (function () {
+        try {
+          var isTouch =
+            "ontouchstart" in window ||
+            navigator.maxTouchPoints > 0 ||
+            /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+          if (!isTouch) return;
+          var meta = document.querySelector('meta[name="viewport"]');
+          if (!meta) return;
+          var vv = window.visualViewport;
+          var rw = (vv && vv.width > 0 ? vv.width * (vv.scale || 1) : window.innerWidth) || 0;
+          var rh = (vv && vv.height > 0 ? vv.height * (vv.scale || 1) : window.innerHeight) || 0;
+          if (rw <= 0 || rh <= 0) {
+            var dpr = window.devicePixelRatio || 1;
+            var rawW = Math.max(window.screen.width || 0, window.screen.height || 0);
+            var rawH = Math.min(window.screen.width || 0, window.screen.height || 0);
+            if (rawW > 1400 && dpr > 1.5 && rawW / dpr >= 480) {
+              rw = rawW / dpr;
+              rh = rawH / dpr;
+            } else {
+              rw = rawW;
+              rh = rawH;
+            }
+          }
+          var w = Math.max(rw, rh);
+          var h = Math.min(rw, rh);
+          if (w <= 0 || h <= 0) return;
+          if (w >= 1180 && h >= 680) return;
+          var scale = Math.min(w / 1220, h / 720, 1);
+          var designWidth = Math.ceil(w / scale);
+          var s = scale.toFixed(4);
+          meta.content =
+            "width=" + designWidth +
+            ", initial-scale=" + s +
+            ", minimum-scale=" + s +
+            ", maximum-scale=" + s +
+            ", user-scalable=no, viewport-fit=cover";
+          window.__YJ_VIEWPORT_STATE__ = { scale: scale, designWidth: designWidth, dipW: w, dipH: h };
+        } catch (e) {}
+      })();
+    </script>
+    <title>月计杀</title>
+    <link rel="icon" type="image/png" href="./yueji-icon.png" />
+    <style>
+      @font-face {
+        font-family: "YJCalligraphy";
+        src: url("./assets/fonts/xingkai.woff2") format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "YJShousha";
+        src: url("./assets/fonts/shousha.woff2") format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "YJLiShu";
+        src: url("./assets/decade/fonts/HYZLSJ.woff2") format("woff2"), url("./assets/decade/fonts/FZLBJW.woff2") format("woff2");
+        font-display: swap;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BEXLKmYw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-uK7E6wrb.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
